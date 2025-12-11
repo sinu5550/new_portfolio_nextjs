@@ -17,19 +17,15 @@ const Banner = () => {
   const socialLink = [
     {
       icon: <FaLinkedinIn />,
-      link: "https://linkedin.com",
-    },
-    {
-      icon: <FaXTwitter />,
-      link: "https://twitter.com",
+      link: "https://www.linkedin.com/in/siyan5550/",
     },
     {
       icon: <FaFacebookF />,
-      link: "https://facebook.com",
+      link: "https://www.facebook.com/intisarahmed.siyan.1",
     },
     {
       icon: <IoLogoGithub />,
-      link: "https://github.com",
+      link: "https://github.com/sinu5550",
     },
   ];
 
@@ -83,12 +79,22 @@ const Banner = () => {
             on building scalable and performance-driven applications.
           </p>
           <div className="flex gap-4 mt-3">
-            <button className="bg-gradient-to-r from-secondary px-4 py-2 rounded-md  hover:bg-blue-700 transition duration-300 font-[500] flex items-center gap-2">
-              <FaDownload /> Resume
-            </button>
-            <button className="border border-secondary px-4 py-2 rounded-md hover:shadow-sm hover:shadow-primary duration-300 font-[500] flex items-center gap-2">
-              <FaPhoneAlt /> Contact Me
-            </button>
+            <a
+              href="https://drive.google.com/file/d/17hFQsAcJhq1HIJb-gOebFG49ob5ZYxQt/view?usp=sharing"
+              target="_blank"
+            >
+              <button className="bg-gradient-to-r from-secondary px-4 py-2 rounded-md  hover:bg-blue-700 transition duration-300 font-[500] flex items-center gap-2">
+                <FaDownload /> Resume
+              </button>
+            </a>
+            <a
+              href="https://drive.google.com/file/d/17hFQsAcJhq1HIJb-gOebFG49ob5ZYxQt/view?usp=sharing"
+              target="_blank"
+            >
+              <button className="border border-secondary px-4 py-2 rounded-md hover:shadow-sm hover:shadow-primary duration-300 font-[500] flex items-center gap-2">
+                <FaPhoneAlt /> Contact Me
+              </button>
+            </a>
           </div>
           <div className="flex w-full flex-col border-opacity-50">
             <div className="divider">Stay Connected</div>
@@ -96,7 +102,7 @@ const Banner = () => {
           <div className="flex gap-3 justify-center">
             {socialLink.map((s) => (
               <div
-                key={s.link}  // Using 'link' as the unique key
+                key={s.link} // Using 'link' as the unique key
                 className="border border-secondary rounded-[4px] p-1.5 hover:shadow-sm hover:shadow-secondary cursor-pointer duration-200"
               >
                 {s.icon}
