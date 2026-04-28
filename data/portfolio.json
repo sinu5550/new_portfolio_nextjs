@@ -1,0 +1,90 @@
+{
+  "profile": {
+    "name": "Intisar Ahmed Siyan",
+    "role": "Full-Stack Software Engineer",
+    "education": "B.Sc. in CSE from AIUB (CGPA: 3.64)",
+    "stats": [
+      "30,000+ lines of production code",
+      "130+ solved algorithmic challenges on HackerRank"
+    ],
+    "experience": [
+      {
+        "company": "Deepchain Labs",
+        "role": "Fullstack Developer Intern (Product Engineering Team)",
+        "focus": "SaaS multi-tenant microservices"
+      },
+      {
+        "company": "Goinnovior Ltd",
+        "role": "Fullstack Developer Intern",
+        "focus": "Built UI features and server-side logic"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "Kahafil Ora Portfolio",
+      "category": "Executive Portfolio",
+      "image": "https://i.postimg.cc/FKf27v47/kahafil.png",
+      "tech": ["Next.js", "Tailwind CSS"],
+      "description": "Executive portfolio developed for the CEO of Goinnovior Ltd, featuring high-end UI/UX and responsive layouts.",
+      "links": {
+        "live": "https://kahafil-ora-portfolio.vercel.app",
+        "repo": "https://github.com/sinu5550/kahafil-ora-portfolio"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Foodio",
+      "category": "Comprehensive Food Ordering Platform",
+      "image": "https://i.postimg.cc/Jhy9G8LV/screencapture-foodio-user-siyan-vercel-app-2026-04-28-19-39-59.png",
+      "tech": ["Next.js", "TypeScript", "NestJS", "Tailwind CSS"],
+      "description": "Architected a decoupled application with a user storefront, secure admin dashboard, and centralized backend.",
+      "links": {
+        "live": "https://foodio-user.vercel.app",
+        "userRepo": "https://github.com/sinu5550/foodio-user",
+        "adminRepo": "https://github.com/sinu5550/foodio-admin",
+        "serverRepo": "https://github.com/sinu5550/foodio-server"
+      }
+    },
+    {
+      "id": "3",
+      "title": "ParkSpotter",
+      "category": "Parking Management System",
+      "image": "https://i.postimg.cc/P5VgXx0B/park.png",
+      "tech": ["React", "JavaScript", "Django REST API", "PWA"],
+      "description": "Multi-dashboard system managing real-time slot bookings and map clustering with 50% faster data retrieval.",
+      "links": {
+        "live": "https://parkspotter.netlify.app/",
+        "userApp": "https://development-parkspotter-pwa.netlify.app/",
+        "adminRepo": "https://github.com/sinu5550/Parkspotter-admin",
+        "frontendRepo": "https://github.com/sinu5550/ParkSpotter-Frontends"
+      }
+    },
+    {
+      "id": "4",
+      "title": "DevTech Ltd.",
+      "category": "IT Solutions Platform",
+      "image": "https://i.postimg.cc/Dwp9vZR9/devtech.png",
+      "tech": ["Next.js", "Tailwind CSS", "Shadcn UI", "GSAP"],
+      "description": "High-performance corporate platform using Next.js server components and complex GSAP animations.",
+      "links": {
+        "live": "https://devtech-agency-nextjs.vercel.app/",
+        "repo": "https://github.com/sinu5550/devtech_agency_nextjs_client"
+      }
+    },
+    {
+      "id": "5",
+      "title": "JustGive",
+      "category": "Donation & Reward Platform",
+      "image": "https://i.postimg.cc/Z5sGbR1t/justgive.png",
+      "tech": ["Django REST API", "JavaScript", "PostgreSQL"],
+      "description": "Secure API backend for item donations and virtual currency transactions with complex database schemas.",
+      "links": {
+        "live": "https://justgive.netlify.app/",
+        "clientSide": "https://github.com/sinu5550/just-give-client",
+        "serverSide": "https://github.com/sinu5550/just-give-server-api"
+      }
+    }
+  ]
+}

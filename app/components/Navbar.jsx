@@ -1,114 +1,77 @@
 "use client";
-import Image from "next/image";
-import React, { useEffect, useState } from "react";
-import logo from "@/public/images/logo.png";
+import React, { useState } from "react";
 import { Link } from "react-scroll";
-
-// React icons
-import { RiMenu3Line } from "react-icons/ri";
-import { RiMenu4Fill } from "react-icons/ri";
+import { RiMenu3Line, RiMenu4Fill } from "react-icons/ri";
+import TextWave from "./TextWave";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [scrollingDown, setScrollingDown] = useState(false);
-  const [prevScrollPos, setPrevScrollPos] = useState(0);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      const currentScrollPos = window.pageYOffset;
-
-      // If scrolling down
-      if (currentScrollPos > prevScrollPos) {
-        setScrollingDown(true);
-      } else {
-        setScrollingDown(false);
-      }
-
-      setPrevScrollPos(currentScrollPos);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, [prevScrollPos]);
 
   const navLinks = [
-    {
-      name: "Home",
-      path: "home",
-    },
-    {
-      name: "About Me",
-      path: "about",
-    },
-    {
-      name: "Experience",
-      path: "exp",
-    },
-    {
-      name: "Skills",
-      path: "skills",
-    },
-    {
-      name: "Projects",
-      path: "projects",
-    },
+    { name: "Home", path: "home" },
+    { name: "About", path: "about" },
+    { name: "Work", path: "exp" },
+    { name: "Projects", path: "projects" },
   ];
 
   return (
-    <div>
-      <div
-        className={`fixed top-0 z-50 w-full flex items-center justify-between border-b border-gray-700 text-white px-6 md:px-10 lg:px-16 py-1 md:py-3 transition-transform backdrop-blur-3xl `}
-      >
-        <div>
-          {/* <Image src={logo} alt="logo" width={50} height={50} /> */}
-          <span className="text-3xl font-bold">Ahmed_Siyan</span>
+    <>
+      <div className={`fixed top-0 z-50 w-full flex items-center justify-between text-white px-6 md:px-12 lg:px-20 py-5 transition-all duration-300 bg-gradient-to-b from-black/80 via-black/40 to-transparent backdrop-blur-[2px]`}>
+        {/* Logo */}
+        <div className="z-50">
+          <Link to="home" smooth={true} duration={800} className="text-xl md:text-2xl font-black uppercase tracking-tighter cursor-pointer text-white drop-shadow-md">
+            <TextWave text="A.Siyan" />
+          </Link>
         </div>
-        {/* Nav */}
-        <div>
-          <nav className="md:flex gap-10 hidden text-lg">
-            {navLinks.map((link) => (
-              <Link
-                key={link.path}
-                to={link.path}
-                offset={-85}
-                smooth={true}
-                duration={400}
-                className="before:w-0 hover:before:w-full before:bg-secondary before:h-[2px] before:transition-all before:duration-300 before:absolute relative before:rounded-full before:bottom-[-2px] hover:text-secondary transition-all duration-300 before:left-0 cursor-pointer"
-              >
-                {link.name}
-              </Link>
-            ))}
-          </nav>
-          <div
-            onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden text-3xl cursor-pointer"
-          >
-            {menuOpen ? <RiMenu4Fill /> : <RiMenu3Line />}
-          </div>
+        
+        {/* Nav Links */}
+        <nav className="md:flex gap-8 hidden">
+          {navLinks.map((link) => (
+            <Link
+              key={link.path}
+              to={link.path}
+              offset={0}
+              smooth={true}
+              duration={800}
+              className="text-xs font-bold uppercase tracking-widest cursor-pointer hover:text-white/70 transition-colors relative group drop-shadow-md"
+            >
+              <TextWave text={link.name} />
+              <span className="absolute -bottom-2 left-0 w-full h-[2px] bg-white scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></span>
+            </Link>
+          ))}
+        </nav>
+
+        {/* Mobile Menu Toggle */}
+        <div
+          onClick={() => setMenuOpen(!menuOpen)}
+          className="md:hidden text-2xl cursor-pointer z-50 drop-shadow-md"
+        >
+          {menuOpen ? <RiMenu4Fill /> : <RiMenu3Line />}
         </div>
       </div>
+
+      {/* Mobile Sidebar */}
       <aside
-        className={`${menuOpen ? "translate-x-0" : " translate-x-[1000px]"
-          } md:hidden fixed flex flex-col gap-3 text-center bg-white/20 backdrop-blur-lg text-black p-6 w-full md:w-[300px] top-[59px] md:top-[67px] transition-all duration-300 z-50`}
+        className={`${
+          menuOpen ? "translate-x-0" : "translate-x-full"
+        } md:hidden fixed inset-0 bg-black text-white flex flex-col justify-center items-center gap-8 transition-transform duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] z-40`}
       >
-        {navLinks.map((link) => (
+        {navLinks.map((link, i) => (
           <Link
-            onClick={() => setMenuOpen(!menuOpen)}
             key={link.name}
             to={link.path}
-            offset={-80}
+            onClick={() => setMenuOpen(false)}
+            offset={0}
             smooth={true}
-            duration={400}
-            className="hover:text-secondary cursor-pointer text-white"
+            duration={800}
+            className="text-4xl font-black uppercase tracking-tighter hover:text-primary transition-colors cursor-pointer"
+            style={{ transitionDelay: `${i * 100}ms` }}
           >
-            {link.name}
+            <TextWave text={link.name} />
           </Link>
         ))}
       </aside>
-    </div>
+    </>
   );
 };
 
