@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Intisar Ahmed Siyan — Full-Stack Software Engineer",
     description: "Fast, scalable products — from multi-tenant backends to polished interfaces.",
-    images: ["/images/profile.png"],
+    images: ["/images/profile.jpg"],
   },
   twitter: { card: "summary_large_image" },
 };

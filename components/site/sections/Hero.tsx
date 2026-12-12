@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
-import profileImg from "@/public/images/profile.png";
+import profileImg from "@/public/images/profile.jpg";
 import Reveal from "../Reveal";
 import SocialIcons from "../SocialIcons";
 import type { Profile, Stat } from "@/types/portfolio";
