@@ -5,6 +5,7 @@ import { Eye, EyeOff, Pencil, Plus, Star, Trash2, X } from "lucide-react";
 import { deleteProject, saveProject, toggleProject } from "@/app/admin_panel/actions/content";
 import type { Project, ProjectLink } from "@/types/portfolio";
 import { Field, Status, Toggle, toList } from "./ui";
+import ImageUpload from "./ImageUpload";
 
 type Draft = Omit<Project, "id" | "tech"> & { tech: string };
 
@@ -68,8 +69,8 @@ export default function ProjectsManager({ projects }: { projects: Project[] }) {
           <Field label="Description"><textarea rows={3} className="input" value={d.description} onChange={(e) => setD({ ...d, description: e.target.value })} /></Field>
         </div>
         <div className="sm:col-span-2">
-          <Field label="Cover image URL" hint="optional — a styled cover is generated if empty">
-            <input className="input" value={d.image} onChange={(e) => setD({ ...d, image: e.target.value })} placeholder="https://i.postimg.cc/…" />
+          <Field label="Cover image" hint="uploaded to Cloudinary · optional — a styled cover is generated if empty">
+            <ImageUpload folder="projects" value={d.image} onChange={(url) => setD({ ...d, image: url })} />
           </Field>
         </div>
         <div className="sm:col-span-2">

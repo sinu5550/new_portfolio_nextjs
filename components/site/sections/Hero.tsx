@@ -76,11 +76,11 @@ export default function Hero({ profile, stats }: { profile: Profile; stats: Stat
           <Reveal delay={0.1} className="relative mx-auto w-full max-w-sm">
             <div className="ring-glow relative aspect-[4/5] overflow-hidden rounded-[28px] border border-line bg-elevated">
               <Image
-                src={profileImg}
+                src={profile.avatar || profileImg}
                 alt={profile.name}
                 fill
                 priority
-                placeholder="blur"
+                placeholder={profile.avatar ? "empty" : "blur"}
                 sizes="(max-width: 1024px) 80vw, 380px"
                 className="object-cover"
               />

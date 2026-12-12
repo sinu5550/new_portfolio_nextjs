@@ -32,7 +32,7 @@ const nextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "i.postimg.cc" },
       { protocol: "https", hostname: "images.unsplash.com" },
-      { protocol: "https", hostname: "res.cloudinary.com" },
+      { protocol: "https", hostname: "res.cloudinary.com", pathname: `/${process.env.CLOUDINARY_CLOUD_NAME || "dddwxyeod"}/**` },
       { protocol: "https", hostname: "i.ibb.co" },
       { protocol: "https", hostname: "raw.githubusercontent.com" },
       { protocol: "https", hostname: "*.supabase.co" },
@@ -40,7 +40,7 @@ const nextConfig = {
   },
   experimental: {
     optimizePackageImports: ["lucide-react", "react-icons"],
-    serverActions: { bodySizeLimit: "1mb" },
+    serverActions: { bodySizeLimit: "5mb" },
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

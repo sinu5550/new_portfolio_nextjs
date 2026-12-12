@@ -24,6 +24,7 @@ export interface Profile {
   location: string;
   email: string;
   resumeUrl: string;
+  avatar: string;
   available: boolean;
   focusAreas: string[];
   socials: Socials;

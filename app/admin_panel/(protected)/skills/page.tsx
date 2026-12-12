@@ -20,7 +20,7 @@ export default async function SkillsPage() {
         fields={[
           { name: "name", label: "Name", placeholder: "Next.js" },
           { name: "category", label: "Category", placeholder: "Frontend / Backend / Data / Tools / Languages" },
-          { name: "icon", label: "Icon URL or /path", hint: "optional", placeholder: "/images/skills/react.png or https://…", wide: true },
+          { name: "icon", label: "Icon", hint: "optional · uploaded to Cloudinary", type: "image", folder: "skills", wide: true },
           { name: "order", label: "Order", type: "number" },
         ]}
       />

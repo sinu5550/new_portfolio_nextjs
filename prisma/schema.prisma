@@ -21,6 +21,7 @@ model Profile {
   location    String   @default("")
   email       String
   resumeUrl   String   @default("")
+  avatar      String   @default("")
   available   Boolean  @default(true)
   focusAreas  String[] @default([])
   socials     Json     @default("{}")

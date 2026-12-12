@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Reveal from "../Reveal";
+import { canOptimize } from "@/lib/images";
 import SectionHeading from "./SectionHeading";
 import type { Skill } from "@/types/portfolio";
 
@@ -29,7 +30,7 @@ export default function SkillsSection({ skills }: { skills: Skill[] }) {
                       alt=""
                       width={18}
                       height={18}
-                      unoptimized={!s.icon.startsWith("/")}
+                      unoptimized={!canOptimize(s.icon)}
                       className="h-[18px] w-[18px] object-contain"
                     />
                   ) : (

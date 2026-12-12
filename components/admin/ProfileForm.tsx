@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { saveProfile } from "@/app/admin_panel/actions/content";
 import type { Profile } from "@/types/portfolio";
 import { Field, Status, Toggle, toList } from "./ui";
+import ImageUpload from "./ImageUpload";
 
 const SOCIALS = ["github", "linkedin", "twitter", "facebook", "website"] as const;
 
@@ -35,6 +36,11 @@ export default function ProfileForm({ initial }: { initial: Profile }) {
   return (
     <form onSubmit={submit} className="space-y-6">
       <section className="card grid gap-4 p-5 sm:grid-cols-2">
+        <div className="sm:col-span-2">
+          <Field label="Profile photo" hint="uploaded to Cloudinary · empty = bundled default photo">
+            <ImageUpload folder="profile" maxSide={1200} value={p.avatar} onChange={(url) => set("avatar", url)} />
+          </Field>
+        </div>
         {text("name", "Full name")}
         {text("role", "Role / title")}
         <div className="sm:col-span-2">

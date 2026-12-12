@@ -4,11 +4,13 @@ import { useRouter } from "next/navigation";
 import { Pencil, Plus, Trash2, X } from "lucide-react";
 import type { ActionResult } from "@/app/admin_panel/actions/content";
 import { Field, Status } from "./ui";
+import ImageUpload from "./ImageUpload";
 
 export type FieldDef = {
   name: string;
   label: string;
-  type?: "text" | "textarea" | "number";
+  type?: "text" | "textarea" | "number" | "image";
+  folder?: "projects" | "skills" | "profile";
   placeholder?: string;
   hint?: string;
   wide?: boolean;
@@ -74,7 +76,15 @@ export default function CrudList({
         {fields.map((f) => (
           <div key={f.name} className={f.wide || f.type === "textarea" ? "sm:col-span-2" : ""}>
             <Field label={f.label} hint={f.hint}>
-              {f.type === "textarea" ? (
+              {f.type === "image" ? (
+                <ImageUpload
+                  compact
+                  maxSide={256}
+                  folder={f.folder ?? "skills"}
+                  value={String(draft[f.name] ?? "")}
+                  onChange={(url) => setDraft({ ...draft, [f.name]: url })}
+                />
+              ) : f.type === "textarea" ? (
                 <textarea
                   rows={4}
                   className="input"

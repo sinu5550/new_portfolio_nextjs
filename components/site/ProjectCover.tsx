@@ -1,22 +1,5 @@
 import Image from "next/image";
-
-const OPTIMIZED_HOSTS = [
-  "i.postimg.cc",
-  "images.unsplash.com",
-  "res.cloudinary.com",
-  "i.ibb.co",
-  "raw.githubusercontent.com",
-];
-
-function canOptimize(src: string) {
-  if (src.startsWith("/")) return true;
-  try {
-    const host = new URL(src).hostname;
-    return OPTIMIZED_HOSTS.includes(host) || host.endsWith(".supabase.co");
-  } catch {
-    return false;
-  }
-}
+import { canOptimize } from "@/lib/images";
 
 /** Project cover image, or a generated typographic cover when no image exists. */
 export default function ProjectCover({

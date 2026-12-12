@@ -44,6 +44,7 @@ export const profileSchema = z.object({
   location: trimmed(120),
   email: z.string().trim().email().max(254),
   resumeUrl: optionalUrl,
+  avatar: optionalUrlOrPath,
   available: z.boolean(),
   focusAreas: z.array(required(80)).max(12),
   socials: z.object({
