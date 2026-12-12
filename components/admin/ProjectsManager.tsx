@@ -6,6 +6,7 @@ import { deleteProject, saveProject, toggleProject } from "@/app/admin_panel/act
 import type { Project, ProjectLink } from "@/types/portfolio";
 import { Field, Status, Toggle, toList } from "./ui";
 import ImageUpload from "./ImageUpload";
+import CaptureButton from "./CaptureButton";
 
 type Draft = Omit<Project, "id" | "tech"> & { tech: string };
 
@@ -69,8 +70,11 @@ export default function ProjectsManager({ projects }: { projects: Project[] }) {
           <Field label="Description"><textarea rows={3} className="input" value={d.description} onChange={(e) => setD({ ...d, description: e.target.value })} /></Field>
         </div>
         <div className="sm:col-span-2">
-          <Field label="Cover image" hint="uploaded to Cloudinary · optional — a styled cover is generated if empty">
-            <ImageUpload folder="projects" value={d.image} onChange={(url) => setD({ ...d, image: url })} />
+          <Field label="Cover image" hint="upload, or auto-capture from the Live link below">
+            <div className="space-y-2">
+              <ImageUpload folder="projects" value={d.image} onChange={(url) => setD({ ...d, image: url })} />
+              <CaptureButton url={d.links.find((l) => l.kind === "live" && l.url.trim())?.url ?? ""} onDone={(url) => setD({ ...d, image: url })} />
+            </div>
           </Field>
         </div>
         <div className="sm:col-span-2">
@@ -94,7 +98,7 @@ export default function ProjectsManager({ projects }: { projects: Project[] }) {
                 <option value="repo">Repo</option>
                 <option value="other">Other</option>
               </select>
-              <button type="button" onClick={() => setD({ ...d, links: d.links.filter((_, idx) => idx !== i) })} className="grid w-9 place-items-center rounded-lg text-muted hover:text-red-300" aria-label="Remove link">
+              <button type="button" onClick={() => setD({ ...d, links: d.links.filter((_, idx) => idx !== i) })} className="grid w-9 place-items-center rounded-lg text-muted hover:text-red-500" aria-label="Remove link">
                 <X size={14} />
               </button>
             </div>
@@ -141,19 +145,19 @@ export default function ProjectsManager({ projects }: { projects: Project[] }) {
               </p>
               <p className="truncate text-sm text-muted">{p.category} · {p.tech.join(", ")}</p>
             </div>
-            <button title={p.featured ? "Unfeature" : "Feature"} onClick={() => run(() => toggleProject(p.id, "featured"), "Updated.")} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-white/5 hover:text-amber-300">
+            <button title={p.featured ? "Unfeature" : "Feature"} onClick={() => run(() => toggleProject(p.id, "featured"), "Updated.")} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-ink/5 hover:text-amber-300">
               <Star size={14} />
             </button>
-            <button title={p.published ? "Hide" : "Publish"} onClick={() => run(() => toggleProject(p.id, "published"), "Updated.")} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-white/5 hover:text-white">
+            <button title={p.published ? "Hide" : "Publish"} onClick={() => run(() => toggleProject(p.id, "published"), "Updated.")} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-ink/5 hover:text-fg">
               {p.published ? <Eye size={14} /> : <EyeOff size={14} />}
             </button>
-            <button title="Edit" onClick={() => open(p)} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-white/5 hover:text-white">
+            <button title="Edit" onClick={() => open(p)} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-ink/5 hover:text-fg">
               <Pencil size={14} />
             </button>
             <button
               title="Delete"
               onClick={() => confirm(`Delete “${p.title}”?`) && run(() => deleteProject(p.id), "Deleted.")}
-              className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-red-500/10 hover:text-red-300"
+              className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-red-500/10 hover:text-red-500"
             >
               <Trash2 size={14} />
             </button>

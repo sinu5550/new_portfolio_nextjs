@@ -86,7 +86,7 @@ export default function ProfileForm({ initial }: { initial: Profile }) {
         ))}
       </section>
 
-      <div className="sticky bottom-4 flex items-center gap-4 rounded-2xl border border-line bg-bg/90 p-3 backdrop-blur">
+      <div className="sticky bottom-4 flex items-center gap-4 rounded-lg border border-line bg-bg/90 p-3 backdrop-blur">
         <button disabled={pending} className="btn-primary h-10">{pending ? "Saving…" : "Save profile"}</button>
         <Status msg={msg} />
       </div>

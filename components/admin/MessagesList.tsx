@@ -32,7 +32,7 @@ export default function MessagesList({ messages }: { messages: Msg[] }) {
             <button disabled={pending} onClick={() => act(() => setMessageRead(m.id, !m.read))} className="btn-ghost h-8 px-3 text-xs">
               {m.read ? <><Mail size={12} /> Mark unread</> : <><MailOpen size={12} /> Mark read</>}
             </button>
-            <button disabled={pending} onClick={() => confirm("Delete this message?") && act(() => deleteMessage(m.id))} className="btn-ghost h-8 px-3 text-xs text-red-300">
+            <button disabled={pending} onClick={() => confirm("Delete this message?") && act(() => deleteMessage(m.id))} className="btn-ghost h-8 px-3 text-xs text-red-500">
               <Trash2 size={12} /> Delete
             </button>
           </div>

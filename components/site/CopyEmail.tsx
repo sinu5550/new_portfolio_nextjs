@@ -6,7 +6,7 @@ export default function CopyEmail({ email }: { email: string }) {
   const [copied, setCopied] = useState(false);
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <a href={`mailto:${email}`} className="text-lg font-medium underline decoration-white/20 underline-offset-4 transition hover:decoration-accent md:text-xl">
+      <a href={`mailto:${email}`} className="text-lg font-medium underline decoration-ink/20 underline-offset-4 transition hover:decoration-accent md:text-xl">
         {email}
       </a>
       <button
@@ -15,7 +15,7 @@ export default function CopyEmail({ email }: { email: string }) {
           setCopied(true);
           setTimeout(() => setCopied(false), 1600);
         }}
-        className="grid h-8 w-8 place-items-center rounded-full border border-line text-muted transition hover:text-white"
+        className="grid h-8 w-8 place-items-center rounded-md border border-line text-muted transition hover:text-fg"
         aria-label="Copy email"
       >
         {copied ? <Check size={14} className="text-live" /> : <Copy size={14} />}

@@ -15,7 +15,11 @@ export default function SmoothScroll() {
       smoothWheel: true,
       anchors: { offset: -72 },
     });
-    return () => lenis.destroy();
+    (window as unknown as { __lenis?: Lenis }).__lenis = lenis;
+    return () => {
+      delete (window as unknown as { __lenis?: Lenis }).__lenis;
+      lenis.destroy();
+    };
   }, []);
   return null;
 }

@@ -40,7 +40,7 @@ export default async function Dashboard() {
       <div className="card mt-6 p-5">
         <div className="flex items-center justify-between">
           <h2 className="font-medium">Recent messages</h2>
-          <Link href="/admin_panel/messages" className="flex items-center gap-1 text-xs text-muted hover:text-white">
+          <Link href="/admin_panel/messages" className="flex items-center gap-1 text-xs text-muted hover:text-fg">
             View all <ArrowRight size={12} />
           </Link>
         </div>

@@ -18,7 +18,7 @@ npm run dev
 
 | Name | Purpose |
 | --- | --- |
-| `DATABASE_URL` | Supabase transaction pooler (port 6543, `?pgbouncer=true&connection_limit=1`) |
+| `DATABASE_URL` | Supabase transaction pooler (port 6543, `?pgbouncer=true&connection_limit=5`) |
 | `DIRECT_URL` | Supabase session pooler (port 5432) — used for migrations |
 | `BETTER_AUTH_SECRET` | 32+ random bytes (`openssl rand -base64 32`) |
 | `BETTER_AUTH_URL` | Optional. Leave unset on Vercel — the `*.vercel.app` URL is detected automatically. Set it only for a custom domain. |

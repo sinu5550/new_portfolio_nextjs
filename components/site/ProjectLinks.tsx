@@ -12,12 +12,12 @@ export default function ProjectLinks({ links, compact }: { links: ProjectLink[];
           href={l.url}
           target="_blank"
           rel="noopener noreferrer"
-          className={`inline-flex items-center gap-1.5 rounded-full border text-xs font-medium transition ${
+          className={`inline-flex items-center gap-1.5 rounded-md border text-xs font-medium transition ${
             compact ? "px-3 py-1.5" : "px-3.5 py-2"
           } ${
             l.kind === "live"
-              ? "border-transparent bg-fg text-bg hover:bg-white"
-              : "border-line bg-white/[0.03] text-fg/85 hover:border-white/20 hover:text-white"
+              ? "border-transparent bg-fg text-bg hover:bg-fg/85"
+              : "border-line bg-ink/[0.03] text-fg/85 hover:border-ink/20 hover:text-fg"
           }`}
         >
           {l.kind === "repo" && <FaGithub size={12} />}

@@ -33,10 +33,10 @@ export default function ProjectsExplorer({ projects }: { projects: Project[] }) 
               setFilter(t);
               setLimit(PAGE);
             }}
-            className={`rounded-full border px-3.5 py-1.5 text-xs transition ${
+            className={`rounded-md border px-3.5 py-1.5 text-xs transition ${
               filter === t
                 ? "border-transparent bg-fg text-bg"
-                : "border-line text-muted hover:border-white/20 hover:text-white"
+                : "border-line text-muted hover:border-ink/20 hover:text-fg"
             }`}
           >
             {t}

@@ -28,7 +28,7 @@ export default async function Home() {
     <>
       <Navbar name={profile.name} resumeUrl={profile.resumeUrl} />
       <main>
-        <Hero profile={profile} stats={stats} />
+        <Hero profile={profile} stats={stats} current={experience[0]} />
         <TechMarquee skills={skills} />
         <About profile={profile} />
         <ExperienceSection items={experience} />

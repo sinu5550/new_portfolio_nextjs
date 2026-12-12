@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import ThemeToggle from "../ThemeToggle";
 
 const LINKS = [
   { href: "#about", label: "About" },
@@ -46,14 +47,14 @@ export default function Navbar({ name, resumeUrl }: { name: string; resumeUrl: s
   return (
     <header className="fixed inset-x-0 top-0 z-50 flex justify-center px-3 pt-3">
       <nav
-        className={`flex w-full max-w-5xl items-center justify-between rounded-full border px-2 py-2 transition-all duration-300 ${
+        className={`flex w-full max-w-5xl items-center justify-between rounded-md border px-2 py-2 transition-all duration-300 ${
           scrolled
-            ? "border-line bg-bg/75 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.6)] backdrop-blur-md"
+            ? "border-line bg-bg/75 shadow-[0_8px_30px_-14px_rgba(0,0,0,0.25)] backdrop-blur-md"
             : "border-transparent bg-transparent"
         }`}
       >
-        <a href="#top" className="flex items-center gap-2.5 rounded-full pl-1 pr-3" aria-label="Back to top">
-          <span className="grid h-8 w-8 place-items-center rounded-full bg-fg font-mono text-xs font-semibold text-bg">
+        <a href="#top" className="flex items-center gap-2.5 rounded-md pl-1 pr-3" aria-label="Back to top">
+          <span className="grid h-8 w-8 place-items-center rounded-md bg-fg font-mono text-xs font-semibold text-bg">
             {initials}
           </span>
           <span className="hidden text-sm font-medium tracking-tight sm:block">{name.split(" ").slice(-1)[0]}</span>
@@ -64,8 +65,8 @@ export default function Navbar({ name, resumeUrl }: { name: string; resumeUrl: s
             <li key={l.href}>
               <a
                 href={l.href}
-                className={`rounded-full px-3.5 py-2 text-[13px] transition-colors ${
-                  active === l.href ? "bg-white/[0.07] text-white" : "text-muted hover:text-white"
+                className={`rounded-md px-3.5 py-2 text-[13px] transition-colors ${
+                  active === l.href ? "bg-ink/[0.07] text-fg" : "text-muted hover:text-fg"
                 }`}
               >
                 {l.label}
@@ -75,6 +76,7 @@ export default function Navbar({ name, resumeUrl }: { name: string; resumeUrl: s
         </ul>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           {resumeUrl && (
             <a
               href={resumeUrl}
@@ -87,7 +89,7 @@ export default function Navbar({ name, resumeUrl }: { name: string; resumeUrl: s
           )}
           <button
             onClick={() => setOpen((v) => !v)}
-            className="grid h-9 w-9 place-items-center rounded-full border border-line md:hidden"
+            className="grid h-9 w-9 place-items-center rounded-md border border-line md:hidden"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
           >
@@ -97,13 +99,13 @@ export default function Navbar({ name, resumeUrl }: { name: string; resumeUrl: s
       </nav>
 
       {open && (
-        <div className="fixed inset-x-3 top-[4.5rem] rounded-2xl border border-line bg-bg/95 p-2 backdrop-blur-md md:hidden">
+        <div className="fixed inset-x-3 top-[4.5rem] rounded-lg border border-line bg-bg/95 p-2 backdrop-blur-md md:hidden">
           {LINKS.map((l) => (
             <a
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
-              className="block rounded-xl px-4 py-3 text-sm text-fg/90 hover:bg-white/5"
+              className="block rounded-md px-4 py-3 text-sm text-fg/90 hover:bg-ink/5"
             >
               {l.label}
             </a>

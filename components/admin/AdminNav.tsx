@@ -24,7 +24,7 @@ export default function AdminNav({ unread }: { unread: number }) {
             key={href}
             href={href}
             className={`flex shrink-0 items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm transition ${
-              active ? "bg-white/[0.07] text-white" : "text-muted hover:bg-white/5 hover:text-white"
+              active ? "bg-ink/[0.07] text-fg" : "text-muted hover:bg-ink/5 hover:text-fg"
             }`}
           >
             <Icon size={15} />

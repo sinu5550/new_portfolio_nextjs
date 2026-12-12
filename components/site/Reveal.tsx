@@ -12,18 +12,21 @@ export default function Reveal({
   y = 18,
   className,
   as = "div",
+  ...data
 }: {
   children: ReactNode;
   delay?: number;
   y?: number;
   className?: string;
   as?: "div" | "li" | "section" | "article";
+  [key: `data-${string}`]: string | boolean | undefined;
 }) {
   const reduce = useReducedMotion();
   const Comp = m[as];
   return (
     <LazyMotion features={domAnimation} strict>
       <Comp
+        {...data}
         className={className}
         initial={reduce ? false : { opacity: 0, y }}
         whileInView={{ opacity: 1, y: 0 }}

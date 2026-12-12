@@ -10,7 +10,7 @@ export default function TechMarquee({ skills }: { skills: Skill[] }) {
         {items.map((s, i) => (
           <span key={`${s.id}-${i}`} className="flex items-center gap-10 font-mono text-sm text-muted">
             {s.name}
-            <span className="text-white/15">✦</span>
+            <span className="text-ink/15">✦</span>
           </span>
         ))}
       </div>

@@ -16,7 +16,7 @@ export default function LoginForm() {
         <input name="password" type="password" required autoComplete="current-password" maxLength={128} className="input" />
       </label>
       {state.error && (
-        <p role="alert" className="rounded-lg border border-red-500/20 bg-red-500/10 px-3 py-2 text-sm text-red-300">
+        <p role="alert" className="rounded-lg border border-red-500/20 bg-red-500/10 px-3 py-2 text-sm text-red-500">
           {state.error}
         </p>
       )}

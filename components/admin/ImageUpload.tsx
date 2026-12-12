@@ -63,7 +63,7 @@ export default function ImageUpload({
     <div className="space-y-2">
       <div className="flex items-center gap-3">
         <div
-          className={`relative shrink-0 overflow-hidden rounded-lg border border-line bg-black/30 ${
+          className={`relative shrink-0 overflow-hidden rounded-lg border border-line bg-ink/[0.03] ${
             compact ? "h-10 w-10" : "h-20 w-32"
           }`}
         >
@@ -80,7 +80,7 @@ export default function ImageUpload({
             {busy ? "Uploading…" : value ? "Replace" : "Upload image"}
           </button>
           {value && !busy && (
-            <button type="button" onClick={() => onChange("")} className="btn-ghost h-9 px-3 text-xs text-red-300">
+            <button type="button" onClick={() => onChange("")} className="btn-ghost h-9 px-3 text-xs text-red-500">
               <X size={13} /> Remove
             </button>
           )}

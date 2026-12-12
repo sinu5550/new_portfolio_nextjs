@@ -1,23 +1,27 @@
 /** @type {import('tailwindcss').Config} */
+const v = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+
 export default {
+  darkMode: "class",
   content: ["./app/**/*.{js,ts,jsx,tsx,mdx}", "./components/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     container: { center: true, padding: { DEFAULT: "1.25rem", md: "2rem" }, screens: { "2xl": "1200px" } },
     extend: {
       colors: {
-        bg: "#07080a",
-        surface: "#0c0e11",
-        elevated: "#12151a",
-        line: "rgba(255,255,255,0.08)",
-        fg: "#ededed",
-        muted: "#8b919c",
-        accent: { DEFAULT: "#7c93ff", soft: "#a5b4ff", deep: "#4f63e0" },
-        live: "#4ade80",
+        bg: v("bg"),
+        surface: v("surface"),
+        elevated: v("elevated"),
+        fg: v("fg"),
+        muted: v("muted"),
+        ink: v("ink"), // black in light mode, white in dark mode — for subtle tints
+        line: "var(--line)",
+        accent: { DEFAULT: v("accent"), soft: v("accent-soft"), deep: v("accent-deep") },
+        live: v("live"),
       },
       fontFamily: {
         sans: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
-        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
         serif: ["var(--font-serif)", "ui-serif", "Georgia", "serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
       keyframes: {
         marquee: { from: { transform: "translateX(0)" }, to: { transform: "translateX(-50%)" } },

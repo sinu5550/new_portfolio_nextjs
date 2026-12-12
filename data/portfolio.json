@@ -2,309 +2,1043 @@
   "profile": {
     "name": "Intisar Ahmed Siyan",
     "role": "Full-Stack Software Engineer",
-    "headline": "I build fast, scalable products — from multi-tenant backends to interfaces people enjoy using.",
-    "bio": "I'm a full-stack engineer who cares about clean architecture, performance and the small details that make software feel effortless. I work across the stack — Next.js and React on the front, NestJS, Node and Django on the back — and I ship with modern, AI-assisted workflows to move from idea to production quickly without cutting corners.",
-    "bioSecondary": "From SaaS microservices to real-time booking systems, I enjoy turning complex problems into simple, reliable products.",
-    "education": "B.Sc. in CSE, AIUB — CGPA 3.64",
+    "headline": "I build and ship production SaaS — multi-tenant platforms, e-commerce systems and the infrastructure that runs them.",
+    "bio": "Full-stack engineer with 1+ year of professional experience shipping production SaaS with Next.js, Node.js, NestJS, Prisma and PostgreSQL. At Ekhone.com I build the company's commercial products — the SoftX e-commerce platform and a multi-tenant HRMS — and run its IT and cloud infrastructure end to end.",
+    "bioSecondary": "I use AI-augmented workflows to ship faster — without lowering the bar on code quality.",
+    "education": "B.Sc. in CSE, AIUB — CGPA 3.62",
     "location": "Dhaka, Bangladesh",
     "email": "intisarahmedsiyan@gmail.com",
     "resumeUrl": "https://drive.google.com/file/d/17hFQsAcJhq1HIJb-gOebFG49ob5ZYxQt/view?usp=sharing",
-    "avatar": "",
+    "avatar": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797059153/portfolio/profile/blajrjj2fpx5tikkro66.jpg",
     "available": true,
     "focusAreas": [
-      "Full-Stack Web Apps",
-      "Microservices & APIs",
-      "SaaS & Multi-tenant Systems",
-      "UI Engineering",
-      "System Architecture"
+      "Multi-tenant SaaS",
+      "E-commerce Platforms",
+      "REST API Design",
+      "Docker & Linux VPS",
+      "Database Migration",
+      "UI Engineering"
     ],
     "socials": {
       "github": "https://github.com/sinu5550",
-      "linkedin": "https://www.linkedin.com/in/siyan5550/",
-      "facebook": "https://www.facebook.com/intisarahmed.siyan.1"
+      "facebook": "https://www.facebook.com/intisarahmed.siyan.1",
+      "linkedin": "https://www.linkedin.com/in/siyan5550/"
     }
   },
   "stats": [
-    { "id": "s1", "value": "30K+", "label": "Lines of production code", "order": 0 },
-    { "id": "s2", "value": "130+", "label": "Algorithmic problems solved on HackerRank", "order": 1 },
-    { "id": "s3", "value": "50+", "label": "Repositories shipped on GitHub", "order": 2 },
-    { "id": "s4", "value": "3.64", "label": "CGPA, B.Sc. in CSE", "order": 3 }
-  ],
-  "experience": [
     {
-      "id": "e1",
-      "company": "Deepchain Labs",
-      "role": "Full-Stack Developer Intern",
-      "period": "Product Engineering Team",
-      "focus": "SaaS · Multi-tenant microservices",
-      "description": "Worked in the product engineering team building features for multi-tenant SaaS microservices across the frontend and backend.",
+      "id": "cmxk3scvm0004uvwkkf0cv2gc",
+      "value": "3+ yrs",
+      "label": "Shipping production SaaS",
       "order": 0
     },
     {
-      "id": "e2",
-      "company": "Goinnovior Ltd",
-      "role": "Full-Stack Developer Intern",
-      "period": "",
-      "focus": "UI features · Server-side logic",
-      "description": "Built UI features and server-side logic for client products, including an executive portfolio for the company's CEO.",
+      "id": "cmxk3scvm0005uvwkoy473igs",
+      "value": "25+",
+      "label": "Projects hosted & maintained",
       "order": 1
+    },
+    {
+      "id": "cmxk3scvm0006uvwkz6jgiplu",
+      "value": "130+",
+      "label": "DSA problems solved on HackerRank",
+      "order": 2
+    },
+    {
+      "id": "cmxk3scvm0007uvwkph66jsgz",
+      "value": "3.62",
+      "label": "CGPA, B.Sc. in CSE (AIUB)",
+      "order": 3
+    }
+  ],
+  "experience": [
+    {
+      "id": "cmxk3sces0000uvwkrixi1oy2",
+      "company": "Ekhone.com",
+      "role": "Software Engineer",
+      "period": "Sep 2026 — Present",
+      "focus": "Software & IT Department",
+      "description": "Build and maintain SoftX, the company's white-label e-commerce SaaS (storefront, admin panel and API) sold to Bangladeshi brands — orders, packaging, Steadfast/Pathao courier booking, stock and profit & loss.\nDelivered and run live client stores on the platform — Ekhone, Glow Korean Beauty and Aurelle Jewellery — porting every platform update across brands while keeping each brand's own design.\nDeveloped a multi-tenant HRMS & payroll SaaS used inside the company, with tenant isolation, role-based access, biometric device integration and GPS/QR attendance.\nContainerized company apps with Docker on a Dokploy-managed Linux VPS, cutting images from 1.5–2.8 GB to ~340 MB and freeing disk for 25+ hosted projects.\nMigrated a live store database from MySQL to Supabase PostgreSQL with field-by-field verification and zero data loss.\nOwn day-to-day IT: servers, domains, Cloudflare DNS and caching, deployments and staff support.",
+      "order": 0
+    },
+    {
+      "id": "cmxk3sces0001uvwk2qxnncg0",
+      "company": "Orbixon Tech",
+      "role": "Full-Stack Developer",
+      "period": "Feb 2026 — Aug 2026",
+      "focus": "Remote · Project-based",
+      "description": "Architected and deployed full-stack web applications and multi-vendor e-commerce platforms to production.\nEngineered end-to-end e-commerce features with Next.js, Node.js, Prisma and PostgreSQL, using SWR for real-time sync and optimistic UI.\nBuilt mobile-first Tailwind CSS storefronts with REST APIs for filtering, cart and checkout.",
+      "order": 1
+    },
+    {
+      "id": "cmxk3sces0002uvwkpyhsynfh",
+      "company": "Deepchain Labs",
+      "role": "Full-Stack Developer",
+      "period": "Apr 2026 — Aug 2026",
+      "focus": "Product Engineering Team",
+      "description": "Designed a scalable Next.js frontend architecture and optimized REST API workflows, cutting page load time by 25%.\nEngineered a multi-tenant SaaS platform with NestJS and PostgreSQL, building secure connection-pooling logic to isolate tenant data.\nWorked with Product and QA in agile sprints, reducing post-release bug reports by 15% through integration tests.",
+      "order": 2
+    },
+    {
+      "id": "cmxk3sces0003uvwkwmk8dn6g",
+      "company": "Goinnovior Ltd.",
+      "role": "Full-Stack Developer Intern",
+      "period": "Dec 2025 — Mar 2026",
+      "focus": "MERN stack",
+      "description": "Developed core full-stack features with the MERN stack, with optimized MongoDB aggregation pipelines for faster complex queries.\nBuilt responsive UI with Tailwind CSS and server-side logic supporting stable workflows across teams.",
+      "order": 3
     }
   ],
   "projects": [
     {
-      "id": "p1",
-      "title": "Foodio",
-      "category": "Food Ordering Platform",
-      "description": "A decoupled food-ordering platform with a customer storefront, a secure admin dashboard and a centralized NestJS backend.",
-      "image": "https://i.postimg.cc/Jhy9G8LV/screencapture-foodio-user-siyan-vercel-app-2026-04-28-19-39-59.png",
-      "tech": ["Next.js", "TypeScript", "NestJS", "Tailwind CSS"],
-      "links": [
-        { "label": "Live", "url": "https://foodio-user.vercel.app", "kind": "live" },
-        { "label": "User App", "url": "https://github.com/sinu5550/foodio-user", "kind": "repo" },
-        { "label": "Admin", "url": "https://github.com/sinu5550/foodio-admin", "kind": "repo" },
-        { "label": "Server", "url": "https://github.com/sinu5550/foodio-server", "kind": "repo" }
+      "id": "cmxk39cg00000uv8oswxznvhg",
+      "title": "Glow Korean Beauty",
+      "category": "Client Store · Built on SoftX",
+      "description": "Full e-commerce platform for an authentic Korean skincare brand — SSR storefront, an admin portal with POS, analytics, inventory and CMS, and a REST API with courier and payment integrations.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060221/portfolio/projects/isvwislmqgubhwewog1y.jpg",
+      "tech": [
+        "Next.js 15",
+        "Express",
+        "Prisma",
+        "MySQL",
+        "Better Auth",
+        "Framer Motion"
       ],
-      "featured": true, "published": true, "year": "2026", "order": 0
+      "links": [
+        {
+          "url": "https://glowkoreanbeautybd.com",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2026",
+      "order": 0
     },
     {
-      "id": "p2",
-      "title": "Smart HRMS",
-      "category": "HR Management SaaS",
-      "description": "A human-resource management system split into an employee-facing frontend, an admin console and a dedicated API server.",
-      "image": "",
-      "tech": ["TypeScript", "REST API", "Admin Dashboard"],
-      "links": [
-        { "label": "Frontend", "url": "https://github.com/sinu5550/smart-hrms-frontend", "kind": "repo" },
-        { "label": "Admin", "url": "https://github.com/sinu5550/smart-hrms-admin", "kind": "repo" },
-        { "label": "Server", "url": "https://github.com/sinu5550/smart-hrms-server", "kind": "repo" }
+      "id": "cmxk39hpc0003uv8o1efocnji",
+      "title": "Kazentic",
+      "category": "Agentic Productivity SaaS · Deepchain Labs",
+      "description": "All-in-one agentic productivity platform for tasks, teamwork and automation. I contributed to the multi-tenant product frontend and the SaaS admin portal as part of Deepchain Labs' product team.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060227/portfolio/projects/ycsxqkazacjp87d8hwgf.jpg",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Microservices",
+        "Multi-tenant SaaS",
+        "Docker"
       ],
-      "featured": true, "published": true, "year": "2026", "order": 1
+      "links": [
+        {
+          "url": "https://kazentic.com",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2026",
+      "order": 1
     },
     {
-      "id": "p3",
-      "title": "ParkSpotter",
-      "category": "Parking Management System",
-      "description": "Multi-dashboard parking system with real-time slot booking and map clustering, delivering 50% faster data retrieval. Ships as a PWA.",
-      "image": "https://i.postimg.cc/P5VgXx0B/park.png",
-      "tech": ["React", "JavaScript", "Django REST API", "PWA"],
-      "links": [
-        { "label": "Live", "url": "https://parkspotter.netlify.app/", "kind": "live" },
-        { "label": "User App", "url": "https://development-parkspotter-pwa.netlify.app/", "kind": "live" },
-        { "label": "Admin", "url": "https://github.com/sinu5550/Parkspotter-admin", "kind": "repo" }
-      ],
-      "featured": true, "published": true, "year": "2024", "order": 2
-    },
-    {
-      "id": "p4",
-      "title": "Kahafil Ora Portfolio",
-      "category": "Executive Portfolio",
-      "description": "Executive portfolio built for the CEO of Goinnovior Ltd, with a premium UI, refined motion and fully responsive layouts.",
-      "image": "https://i.postimg.cc/FKf27v47/kahafil.png",
-      "tech": ["Next.js", "TypeScript", "Tailwind CSS"],
-      "links": [
-        { "label": "Live", "url": "https://kahafil-ora-portfolio.vercel.app", "kind": "live" },
-        { "label": "Code", "url": "https://github.com/sinu5550/kahafil-ora-portfolio", "kind": "repo" }
-      ],
-      "featured": true, "published": true, "year": "2026", "order": 3
-    },
-    {
-      "id": "p5",
+      "id": "cmxk1opbp000auvpkr4ijpxxc",
       "title": "DevTech Ltd.",
       "category": "IT Solutions Platform",
       "description": "High-performance corporate site using Next.js server components and choreographed GSAP animations.",
-      "image": "https://i.postimg.cc/Dwp9vZR9/devtech.png",
-      "tech": ["Next.js", "Tailwind CSS", "Shadcn UI", "GSAP"],
-      "links": [
-        { "label": "Live", "url": "https://devtech-agency-nextjs.vercel.app/", "kind": "live" },
-        { "label": "Code", "url": "https://github.com/sinu5550/devtech_agency_nextjs_client", "kind": "repo" }
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060254/portfolio/projects/ek7yy1haiy8hpnucwt42.jpg",
+      "tech": [
+        "Next.js",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "GSAP"
       ],
-      "featured": false, "published": true, "year": "2025", "order": 4
+      "links": [
+        {
+          "url": "https://devtech-agency-nextjs.vercel.app/",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://github.com/sinu5550/devtech_agency_nextjs_client",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2025",
+      "order": 2
     },
     {
-      "id": "p6",
+      "id": "cmxk1opbp0009uvpkzfkm1725",
+      "title": "Kahafil Ora Portfolio",
+      "category": "Executive Portfolio",
+      "description": "Executive portfolio built for the CEO of Goinnovior Ltd, with a premium editorial UI, refined motion and fully responsive layouts.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060250/portfolio/projects/jsexmrsgk9nwpbr18nhh.jpg",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "links": [
+        {
+          "url": "https://kahafil-ora-portfolio.vercel.app",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://github.com/sinu5550/kahafil-ora-portfolio",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2025",
+      "order": 3
+    },
+    {
+      "id": "cmxk1opbp000fuvpksvoax60y",
+      "title": "Dazzling Diva",
+      "category": "Fashion E-commerce · Orbixon Tech",
+      "description": "Responsive, high-performance fashion storefront with optimized images, category filtering, cart and checkout flows built on backend REST APIs.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060246/portfolio/projects/jf0fyoce471bmit33j1x.jpg",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "REST APIs"
+      ],
+      "links": [
+        {
+          "url": "https://dazzlingdivabd.com",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2026",
+      "order": 4
+    },
+    {
+      "id": "cmxk1opbp0007uvpkh9rc7a3b",
+      "title": "HRMS Pro",
+      "category": "Multi-tenant HR & Payroll SaaS · Ekhone.com",
+      "description": "Cloud HRMS in production: employees, departments, shifts, leave, payroll, loans and payslips, plus a platform-owner app for subscriptions. Hikvision & ZKTeco biometric integration, GPS-geofenced and QR attendance, strict tenant isolation.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797062096/portfolio/projects/ffsskqgtq6bxg5ftyvrw.png",
+      "tech": [
+        "Next.js",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "PWA"
+      ],
+      "links": [
+        {
+          "url": "https://app.creativeboxbd.com",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2026",
+      "order": 5
+    },
+    {
+      "id": "cmxk39fja0002uv8o9svdcp7f",
+      "title": "SoftX — E-commerce SaaS",
+      "category": "Ekhone.com Product",
+      "description": "White-label, multi-brand e-commerce SaaS with storefront, admin panel, client portal, support tickets and live chat. Includes an inventory module with a PostgreSQL trigger-based stock ledger, courier fraud checks, packaging flow and Steadfast/Pathao integration.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797061461/portfolio/projects/czvdo774yemybpwcr8ik.jpg",
+      "tech": [
+        "Next.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Better Auth",
+        "Tailwind CSS"
+      ],
+      "links": [
+        {
+          "url": "https://softx.bd",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://demogear.softx.bd",
+          "kind": "live",
+          "label": "Demo Store"
+        },
+        {
+          "url": "https://demogear-admin.softx.bd",
+          "kind": "live",
+          "label": "Demo Admin"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2026",
+      "order": 6
+    },
+    {
+      "id": "cmxk39e0k0001uv8ox6pgd5gr",
+      "title": "Aurelle Jewellery",
+      "category": "Client Store · Built on SoftX",
+      "description": "Premium jewellery store with a customer storefront, admin portal (POS, analytics, inventory, CMS) and an Express API with Better Auth, transactional email, PDF invoices and Cloudflare optimisation.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060223/portfolio/projects/dothy2auzyc8zxq8xjqa.jpg",
+      "tech": [
+        "Next.js",
+        "Express",
+        "Prisma",
+        "Supabase Postgres",
+        "Better Auth",
+        "Brevo"
+      ],
+      "links": [
+        {
+          "url": "https://aurellejewellery.online",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "year": "2026",
+      "order": 7
+    },
+    {
+      "id": "cmxk39mco0005uv8o7y65fq9c",
+      "title": "VoltGear BD",
+      "category": "Gadget Store + Admin ERP",
+      "description": "Gadget store with a full operations ERP: order pipeline, packaging and dispatch, Steadfast/Pathao courier booking, stock, discounts, landing pages and P&L accounting.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060233/portfolio/projects/zhwiobhldl4rqhxiyppo.jpg",
+      "tech": [
+        "Next.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "links": [
+        {
+          "url": "https://demogear.softx.bd",
+          "kind": "live",
+          "label": "Store"
+        },
+        {
+          "url": "https://demogear-admin.softx.bd",
+          "kind": "live",
+          "label": "Admin Demo"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2026",
+      "order": 8
+    },
+    {
+      "id": "cmxk39nun0006uv8orrm2gxjv",
+      "title": "Herbal Hub",
+      "category": "Herbal Products E-commerce",
+      "description": "Storefront for natural herbal wellness products with category browsing, COD checkout and nationwide delivery, managed from a custom admin.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060235/portfolio/projects/matrwngdfd5n92t8tvsg.jpg",
+      "tech": [
+        "Next.js",
+        "Express",
+        "Prisma"
+      ],
+      "links": [
+        {
+          "url": "https://shukriabd.com",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2025",
+      "order": 9
+    },
+    {
+      "id": "cmxk39r1f0008uv8obe8yscng",
+      "title": "Junior Master",
+      "category": "Kids & Toys E-commerce",
+      "description": "Toy and learning-products store for children — STEM kits, puzzles and brain teasers — with fast product discovery.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060239/portfolio/projects/z72tnus53xsdcxsjgvzb.jpg",
+      "tech": [
+        "Next.js",
+        "Tailwind CSS"
+      ],
+      "links": [
+        {
+          "url": "https://juniormasterbd.com",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2025",
+      "order": 10
+    },
+    {
+      "id": "cmxk39slz0009uv8ocp5yi8gh",
+      "title": "Kabana",
+      "category": "Furniture E-commerce",
+      "description": "Furniture and interior store with collection-based merchandising, built on my multi-vendor commerce stack.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060242/portfolio/projects/kvoo3uyilzgl3js5vkrj.jpg",
+      "tech": [
+        "Next.js",
+        "Node.js",
+        "Admin Dashboard"
+      ],
+      "links": [
+        {
+          "url": "https://www.kabanabd.com",
+          "kind": "live",
+          "label": "Live"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2024",
+      "order": 11
+    },
+    {
+      "id": "cmxk1opbp000buvpkzcufqtzg",
       "title": "Ekhone E-commerce",
-      "category": "E-commerce Platform",
-      "description": "Full e-commerce suite with a shopping storefront, an admin panel for catalogue and orders, and a Node.js API server.",
-      "image": "",
-      "tech": ["JavaScript", "Node.js", "Admin Dashboard"],
-      "links": [
-        { "label": "Storefront", "url": "https://github.com/sinu5550/ekhone-ecommerce-frontend", "kind": "repo" },
-        { "label": "Admin", "url": "https://github.com/sinu5550/ekhone-ecommerce-admin", "kind": "repo" },
-        { "label": "Server", "url": "https://github.com/sinu5550/ekhone-ecommerce-server", "kind": "repo" }
+      "category": "Client Store · Built on SoftX",
+      "description": "Electronics and smartphone store with storefront, admin panel for catalogue and orders, and a Node.js API server.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060243/portfolio/projects/kajevnoxhlgqceiztcfo.jpg",
+      "tech": [
+        "JavaScript",
+        "Node.js",
+        "Admin Dashboard"
       ],
-      "featured": false, "published": true, "year": "2026", "order": 5
+      "links": [
+        {
+          "url": "https://ekhone.xyz",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://github.com/sinu5550/ekhone-ecommerce-frontend",
+          "kind": "repo",
+          "label": "Storefront"
+        },
+        {
+          "url": "https://github.com/sinu5550/ekhone-ecommerce-server",
+          "kind": "repo",
+          "label": "Server"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2025",
+      "order": 12
     },
     {
-      "id": "p7",
-      "title": "Multivendor Marketplace",
-      "category": "Multi-vendor E-commerce",
-      "description": "A multi-vendor marketplace with a dedicated seller dashboard for managing products, inventory and orders.",
-      "image": "",
-      "tech": ["TypeScript", "Next.js", "Dashboard"],
-      "links": [
-        { "label": "Marketplace", "url": "https://github.com/sinu5550/multivendor-e-commerce", "kind": "repo" },
-        { "label": "Seller Dashboard", "url": "https://github.com/sinu5550/multivendor-seller-dashboard", "kind": "repo" }
+      "id": "cmxk1opbp0006uvpk060gous1",
+      "title": "Foodio",
+      "category": "Food Ordering Platform",
+      "description": "Decoupled food-ordering platform with a customer storefront, a secure admin dashboard and a centralized NestJS backend.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060248/portfolio/projects/vnivksdpd5n0ofoayyra.jpg",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "NestJS",
+        "Tailwind CSS"
       ],
-      "featured": false, "published": true, "year": "2026", "order": 6
+      "links": [
+        {
+          "url": "https://foodio-user-siyan.vercel.app",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://foodio-admin-siyan.vercel.app",
+          "kind": "live",
+          "label": "Admin"
+        },
+        {
+          "url": "https://github.com/sinu5550/foodio-server",
+          "kind": "repo",
+          "label": "Server"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2025",
+      "order": 13
     },
     {
-      "id": "p8",
+      "id": "cmxk1opbp0008uvpklp0ayc5s",
+      "title": "ParkSpotter",
+      "category": "Parking Management · Team Project",
+      "description": "Multi-dashboard system (user, park owner, admin) for real-time slot booking, with optimized data pipelines for 50% faster admin dashboard loading and JWT auth.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060252/portfolio/projects/itubke4wiwfbh0nao4pk.jpg",
+      "tech": [
+        "React",
+        "Redux",
+        "Django REST",
+        "PWA"
+      ],
+      "links": [
+        {
+          "url": "https://parkspotter.netlify.app/",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://development-parkspotter-pwa.netlify.app/",
+          "kind": "live",
+          "label": "User App"
+        },
+        {
+          "url": "https://github.com/sinu5550/Parkspotter-admin",
+          "kind": "repo",
+          "label": "Admin"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2024",
+      "order": 14
+    },
+    {
+      "id": "cmxk1opbp000euvpk4c87a82w",
+      "title": "StepNext Job Portal",
+      "category": "Job Portal",
+      "description": "Job portal connecting candidates and employers with search, listings, applications and a résumé builder.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060256/portfolio/projects/rfujveuzkgnbpnjbpycd.jpg",
+      "tech": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "links": [
+        {
+          "url": "https://stepnext-job-portal.vercel.app",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://github.com/sinu5550/stepnext-job-portal",
+          "kind": "repo",
+          "label": "Client"
+        },
+        {
+          "url": "https://github.com/sinu5550/stepnext-jobportal-server",
+          "kind": "repo",
+          "label": "Server"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2025",
+      "order": 15
+    },
+    {
+      "id": "cmxk1opbp000guvpkpctoqa6c",
+      "title": "HRMS",
+      "category": "HR Management",
+      "description": "HR dashboard for employees, attendance, leave, payroll and projects with a TypeScript client and Node.js server.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060258/portfolio/projects/gg3ukshlstmuets2vhub.jpg",
+      "tech": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "links": [
+        {
+          "url": "https://hrms-client-siyan.vercel.app",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://github.com/sinu5550/hrms-client",
+          "kind": "repo",
+          "label": "Client"
+        },
+        {
+          "url": "https://github.com/sinu5550/hrms-server",
+          "kind": "repo",
+          "label": "Server"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2025",
+      "order": 16
+    },
+    {
+      "id": "cmxk1opbp000huvpklzpmiah5",
+      "title": "JustGive",
+      "category": "Donation & Reward Platform",
+      "description": "Secure API backend for item donations and virtual-currency rewards with a relational database schema.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060260/portfolio/projects/da2ayq5telxhh0ylve44.jpg",
+      "tech": [
+        "Django REST API",
+        "JavaScript",
+        "PostgreSQL"
+      ],
+      "links": [
+        {
+          "url": "https://justgive.netlify.app/",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://github.com/sinu5550/just-give-server-api",
+          "kind": "repo",
+          "label": "API"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2024",
+      "order": 17
+    },
+    {
+      "id": "cmxk1opbp000nuvpkwmvom0nw",
+      "title": "Bikers Hub",
+      "category": "Inventory Management",
+      "description": "Bike inventory web app with stock management, a JavaScript client and a Node.js server.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060262/portfolio/projects/yyw0pzorh16u0s2t3zry.jpg",
+      "tech": [
+        "JavaScript",
+        "Node.js",
+        "Firebase"
+      ],
+      "links": [
+        {
+          "url": "https://bikers-hub-71c12.firebaseapp.com/",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://github.com/sinu5550/bikers-hub",
+          "kind": "repo",
+          "label": "Client"
+        },
+        {
+          "url": "https://github.com/sinu5550/bikers-hub-server",
+          "kind": "repo",
+          "label": "Server"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2023",
+      "order": 18
+    },
+    {
+      "id": "cmxk1opbp000duvpk4agvdsp2",
       "title": "Hospital Management System",
       "category": "Healthcare Software",
       "description": "Hospital management application covering patients, doctors and appointments in a typed, maintainable codebase.",
       "image": "",
-      "tech": ["TypeScript"],
-      "links": [
-        { "label": "Code", "url": "https://github.com/sinu5550/Hospital-Management-System", "kind": "repo" }
+      "tech": [
+        "TypeScript"
       ],
-      "featured": false, "published": true, "year": "2026", "order": 7
+      "links": [
+        {
+          "url": "https://github.com/sinu5550/Hospital-Management-System",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2024",
+      "order": 19
     },
     {
-      "id": "p9",
-      "title": "StepNext Job Portal",
-      "category": "Job Portal",
-      "description": "Job portal connecting candidates and employers, with job listings, applications and a separate API server.",
-      "image": "",
-      "tech": ["JavaScript", "Node.js"],
-      "links": [
-        { "label": "Client", "url": "https://github.com/sinu5550/stepnext-job-portal", "kind": "repo" },
-        { "label": "Server", "url": "https://github.com/sinu5550/stepnext-jobportal-server", "kind": "repo" }
-      ],
-      "featured": false, "published": true, "year": "2026", "order": 8
-    },
-    {
-      "id": "p10",
-      "title": "Dazzling Diva",
-      "category": "Fashion E-commerce",
-      "description": "Storefront for a fashion brand with product browsing, cart and a polished shopping experience.",
-      "image": "",
-      "tech": ["JavaScript"],
-      "links": [
-        { "label": "Code", "url": "https://github.com/sinu5550/dazzling-diva-ecommerce-frontend", "kind": "repo" }
-      ],
-      "featured": false, "published": true, "year": "2026", "order": 9
-    },
-    {
-      "id": "p11",
-      "title": "HRMS",
-      "category": "HR Management",
-      "description": "Earlier iteration of an HR management system with a TypeScript client and a Node.js server.",
-      "image": "",
-      "tech": ["TypeScript", "Node.js"],
-      "links": [
-        { "label": "Client", "url": "https://github.com/sinu5550/hrms-client", "kind": "repo" },
-        { "label": "Server", "url": "https://github.com/sinu5550/hrms-server", "kind": "repo" }
-      ],
-      "featured": false, "published": true, "year": "2026", "order": 10
-    },
-    {
-      "id": "p12",
-      "title": "JustGive",
-      "category": "Donation & Reward Platform",
-      "description": "Secure API backend for item donations and virtual-currency transactions with a relational database schema.",
-      "image": "https://i.postimg.cc/Z5sGbR1t/justgive.png",
-      "tech": ["Django REST API", "JavaScript", "PostgreSQL"],
-      "links": [
-        { "label": "Live", "url": "https://justgive.netlify.app/", "kind": "live" },
-        { "label": "Client", "url": "https://github.com/sinu5550/just-give-client", "kind": "repo" },
-        { "label": "API", "url": "https://github.com/sinu5550/just-give-server-api", "kind": "repo" }
-      ],
-      "featured": false, "published": true, "year": "2024", "order": 11
-    },
-    {
-      "id": "p13",
+      "id": "cmxk1opbp000iuvpk5tyf5cui",
       "title": "Lifestyle Achievement Passport",
       "category": "Web Application",
       "description": "A decentralized lifestyle achievement passport for recording and verifying personal milestones.",
       "image": "",
-      "tech": ["PHP"],
-      "links": [
-        { "label": "Code", "url": "https://github.com/sinu5550/decentralized_lifestyle_achievement_passport", "kind": "repo" }
+      "tech": [
+        "PHP"
       ],
-      "featured": false, "published": true, "year": "2026", "order": 12
+      "links": [
+        {
+          "url": "https://github.com/sinu5550/decentralized_lifestyle_achievement_passport",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2025",
+      "order": 20
     },
     {
-      "id": "p14",
+      "id": "cmxk1opbp000juvpkvji5zhl3",
       "title": "Quizistic",
       "category": "Quiz Platform",
       "description": "Quiz platform built with Django where users take quizzes by category and track their scores.",
       "image": "",
-      "tech": ["Python", "Django"],
-      "links": [
-        { "label": "Code", "url": "https://github.com/sinu5550/Quizistic", "kind": "repo" }
+      "tech": [
+        "Python",
+        "Django"
       ],
-      "featured": false, "published": true, "year": "2024", "order": 13
+      "links": [
+        {
+          "url": "https://github.com/sinu5550/Quizistic",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2023",
+      "order": 21
     },
     {
-      "id": "p15",
+      "id": "cmxk1opbp000kuvpkgelhiil2",
       "title": "Library Management System",
       "category": "Management System",
       "description": "Library management app for books, borrowing and returns with user accounts.",
       "image": "",
-      "tech": ["Python", "Django"],
-      "links": [
-        { "label": "Code", "url": "https://github.com/sinu5550/Library_Management_System", "kind": "repo" }
+      "tech": [
+        "Python",
+        "Django"
       ],
-      "featured": false, "published": true, "year": "2024", "order": 14
+      "links": [
+        {
+          "url": "https://github.com/sinu5550/Library_Management_System",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2024",
+      "order": 22
     },
     {
-      "id": "p16",
+      "id": "cmxk1opbp000luvpkls4tlsw8",
       "title": "Car Mart",
       "category": "Marketplace",
       "description": "Car marketplace where users browse brands, view cars and place orders.",
       "image": "",
-      "tech": ["Python", "Django"],
-      "links": [
-        { "label": "Code", "url": "https://github.com/sinu5550/car-mart", "kind": "repo" }
+      "tech": [
+        "Python",
+        "Django"
       ],
-      "featured": false, "published": true, "year": "2024", "order": 15
+      "links": [
+        {
+          "url": "https://github.com/sinu5550/car-mart",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2023",
+      "order": 23
     },
     {
-      "id": "p17",
+      "id": "cmxk1opbp000muvpktducmlsz",
       "title": "Employee Management System",
       "category": "Management System",
       "description": "Employee management system for records and administration, built for the Web Technologies course.",
       "image": "",
-      "tech": ["PHP"],
-      "links": [
-        { "label": "Code", "url": "https://github.com/sinu5550/employee-management-system-Webtech", "kind": "repo" }
+      "tech": [
+        "PHP"
       ],
-      "featured": false, "published": true, "year": "2025", "order": 16
+      "links": [
+        {
+          "url": "https://github.com/sinu5550/employee-management-system-Webtech",
+          "kind": "repo",
+          "label": "Code"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2024",
+      "order": 24
     },
     {
-      "id": "p18",
-      "title": "Bikers Hub",
-      "category": "Inventory Management",
-      "description": "Bike inventory web app with a JavaScript client and a Node.js server.",
-      "image": "",
-      "tech": ["JavaScript", "Node.js"],
-      "links": [
-        { "label": "Client", "url": "https://github.com/sinu5550/bikers-hub", "kind": "repo" },
-        { "label": "Server", "url": "https://github.com/sinu5550/bikers-hub-server", "kind": "repo" }
+      "id": "cmxk39j9e0004uv8oarlm5ed6",
+      "title": "BDPlaza",
+      "category": "Multi-vendor Marketplace · Orbixon Tech",
+      "description": "Production multi-vendor marketplace with server components, dynamic routing and Prisma schemas for vendors, inventory, pricing tiers and orders. SWR caching and background revalidation keep the UI fast under load.",
+      "image": "https://res.cloudinary.com/dddwxyeod/image/upload/v1797060229/portfolio/projects/med9qfpqlx5igpvxjcdl.jpg",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Prisma",
+        "PostgreSQL",
+        "SWR"
       ],
-      "featured": false, "published": true, "year": "2023", "order": 17
+      "links": [
+        {
+          "url": "https://bdplaza.com.bd",
+          "kind": "live",
+          "label": "Live"
+        },
+        {
+          "url": "https://bdplaza-seller.vercel.app/",
+          "kind": "live",
+          "label": "Seller Dashboard"
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "year": "2026",
+      "order": 25
     }
   ],
   "skills": [
-    { "id": "k1", "name": "TypeScript", "icon": "/images/skills/typescript.png", "category": "Languages", "order": 0 },
-    { "id": "k2", "name": "JavaScript", "icon": "/images/skills/javascript.png", "category": "Languages", "order": 1 },
-    { "id": "k3", "name": "Python", "icon": "/images/skills/python.png", "category": "Languages", "order": 2 },
-    { "id": "k4", "name": "Java", "icon": "/images/skills/java.png", "category": "Languages", "order": 3 },
-    { "id": "k5", "name": "C++", "icon": "/images/skills/c++.png", "category": "Languages", "order": 4 },
-    { "id": "k6", "name": "C", "icon": "/images/skills/c.png", "category": "Languages", "order": 5 },
-    { "id": "k7", "name": "Next.js", "icon": "/images/skills/next.png", "category": "Frontend", "order": 6 },
-    { "id": "k8", "name": "React", "icon": "/images/skills/react.png", "category": "Frontend", "order": 7 },
-    { "id": "k9", "name": "Tailwind CSS", "icon": "", "category": "Frontend", "order": 8 },
-    { "id": "k10", "name": "NestJS", "icon": "", "category": "Backend", "order": 9 },
-    { "id": "k11", "name": "Node.js", "icon": "/images/skills/node.png", "category": "Backend", "order": 10 },
-    { "id": "k12", "name": "Express", "icon": "/images/skills/express.png", "category": "Backend", "order": 11 },
-    { "id": "k13", "name": "Django", "icon": "/images/skills/django.png", "category": "Backend", "order": 12 },
-    { "id": "k14", "name": "PostgreSQL", "icon": "", "category": "Data", "order": 13 },
-    { "id": "k15", "name": "MongoDB", "icon": "/images/skills/mongodb.png", "category": "Data", "order": 14 },
-    { "id": "k16", "name": "Prisma", "icon": "", "category": "Data", "order": 15 },
-    { "id": "k17", "name": "Firebase", "icon": "/images/skills/firebase.png", "category": "Data", "order": 16 },
-    { "id": "k18", "name": "Git", "icon": "/images/skills/git.png", "category": "Tools", "order": 17 },
-    { "id": "k19", "name": "VS Code", "icon": "/images/skills/vscode.png", "category": "Tools", "order": 18 },
-    { "id": "k20", "name": "AI-assisted Dev", "icon": "", "category": "Tools", "order": 19 }
+    {
+      "id": "cmxk3sdc70008uvwkp181esyu",
+      "name": "TypeScript",
+      "icon": "https://cdn.simpleicons.org/typescript",
+      "category": "Languages",
+      "order": 0
+    },
+    {
+      "id": "cmxk3sdc70009uvwknrkbv9v6",
+      "name": "JavaScript",
+      "icon": "https://cdn.simpleicons.org/javascript",
+      "category": "Languages",
+      "order": 1
+    },
+    {
+      "id": "cmxk3sdc7000auvwkcfcp3gzm",
+      "name": "Python",
+      "icon": "https://cdn.simpleicons.org/python",
+      "category": "Languages",
+      "order": 2
+    },
+    {
+      "id": "cmxk3sdc7000buvwk9kosc1pd",
+      "name": "Java",
+      "icon": "https://cdn.simpleicons.org/openjdk",
+      "category": "Languages",
+      "order": 3
+    },
+    {
+      "id": "cmxk3sdc7000cuvwkkh00a6xn",
+      "name": "C++",
+      "icon": "https://cdn.simpleicons.org/cplusplus",
+      "category": "Languages",
+      "order": 4
+    },
+    {
+      "id": "cmxk3sdc7000duvwk1bqs3ece",
+      "name": "SQL",
+      "icon": "",
+      "category": "Languages",
+      "order": 5
+    },
+    {
+      "id": "cmxk3sdc7000euvwku109cp07",
+      "name": "Next.js",
+      "icon": "https://cdn.simpleicons.org/nextdotjs",
+      "category": "Frontend",
+      "order": 6
+    },
+    {
+      "id": "cmxk3sdc7000fuvwk1c4whh8t",
+      "name": "React",
+      "icon": "https://cdn.simpleicons.org/react",
+      "category": "Frontend",
+      "order": 7
+    },
+    {
+      "id": "cmxk3sdc7000guvwk3inu1uuq",
+      "name": "Tailwind CSS",
+      "icon": "https://cdn.simpleicons.org/tailwindcss",
+      "category": "Frontend",
+      "order": 8
+    },
+    {
+      "id": "cmxk3sdc7000huvwkyluuiwsr",
+      "name": "TanStack Query",
+      "icon": "https://cdn.simpleicons.org/reactquery",
+      "category": "Frontend",
+      "order": 9
+    },
+    {
+      "id": "cmxk3sdc7000iuvwkit1cs1bx",
+      "name": "SWR",
+      "icon": "https://cdn.simpleicons.org/swr",
+      "category": "Frontend",
+      "order": 10
+    },
+    {
+      "id": "cmxk3sdc7000juvwkomyffhc7",
+      "name": "Redux",
+      "icon": "https://cdn.simpleicons.org/redux",
+      "category": "Frontend",
+      "order": 11
+    },
+    {
+      "id": "cmxk3sdc7000kuvwkv06haavo",
+      "name": "GSAP",
+      "icon": "https://cdn.simpleicons.org/greensock",
+      "category": "Frontend",
+      "order": 12
+    },
+    {
+      "id": "cmxk3sdc7000luvwk4vt9fof9",
+      "name": "PWA",
+      "icon": "https://cdn.simpleicons.org/pwa",
+      "category": "Frontend",
+      "order": 13
+    },
+    {
+      "id": "cmxk3sdc7000muvwk8zt6ya4d",
+      "name": "Node.js",
+      "icon": "https://cdn.simpleicons.org/nodedotjs",
+      "category": "Backend",
+      "order": 14
+    },
+    {
+      "id": "cmxk3sdc7000nuvwk1rpyibiy",
+      "name": "Express",
+      "icon": "https://cdn.simpleicons.org/express",
+      "category": "Backend",
+      "order": 15
+    },
+    {
+      "id": "cmxk3sdc7000ouvwk0fvhxroh",
+      "name": "NestJS",
+      "icon": "https://cdn.simpleicons.org/nestjs",
+      "category": "Backend",
+      "order": 16
+    },
+    {
+      "id": "cmxk3sdc7000puvwkdschmlsz",
+      "name": "Django REST",
+      "icon": "https://cdn.simpleicons.org/django",
+      "category": "Backend",
+      "order": 17
+    },
+    {
+      "id": "cmxk3sdc7000quvwkxjnzxxbl",
+      "name": "Better Auth",
+      "icon": "https://cdn.simpleicons.org/betterauth/000000",
+      "category": "Backend",
+      "order": 18
+    },
+    {
+      "id": "cmxk3sdc7000ruvwkroe8hznh",
+      "name": "JWT",
+      "icon": "https://cdn.simpleicons.org/jsonwebtokens",
+      "category": "Backend",
+      "order": 19
+    },
+    {
+      "id": "cmxk3sdc7000suvwk867zxizb",
+      "name": "PostgreSQL",
+      "icon": "https://cdn.simpleicons.org/postgresql",
+      "category": "Databases",
+      "order": 20
+    },
+    {
+      "id": "cmxk3sdc7000tuvwkhvtleyau",
+      "name": "MySQL",
+      "icon": "https://cdn.simpleicons.org/mysql",
+      "category": "Databases",
+      "order": 21
+    },
+    {
+      "id": "cmxk3sdc7000uuvwk60h9ae14",
+      "name": "MongoDB",
+      "icon": "https://cdn.simpleicons.org/mongodb",
+      "category": "Databases",
+      "order": 22
+    },
+    {
+      "id": "cmxk3sdc7000vuvwkag482pin",
+      "name": "Prisma",
+      "icon": "https://cdn.simpleicons.org/prisma",
+      "category": "Databases",
+      "order": 23
+    },
+    {
+      "id": "cmxk3sdc7000wuvwkuhwprhi1",
+      "name": "Supabase",
+      "icon": "https://cdn.simpleicons.org/supabase",
+      "category": "Databases",
+      "order": 24
+    },
+    {
+      "id": "cmxk3sdc7000xuvwkeyyp5evr",
+      "name": "Docker",
+      "icon": "https://cdn.simpleicons.org/docker",
+      "category": "DevOps & Cloud",
+      "order": 25
+    },
+    {
+      "id": "cmxk3sdc7000yuvwkqs0ciu1j",
+      "name": "Dokploy",
+      "icon": "",
+      "category": "DevOps & Cloud",
+      "order": 26
+    },
+    {
+      "id": "cmxk3sdc7000zuvwk6avzg4rq",
+      "name": "Linux VPS",
+      "icon": "https://cdn.simpleicons.org/linux",
+      "category": "DevOps & Cloud",
+      "order": 27
+    },
+    {
+      "id": "cmxk3sdc70010uvwk7whmym1k",
+      "name": "Cloudflare",
+      "icon": "https://cdn.simpleicons.org/cloudflare",
+      "category": "DevOps & Cloud",
+      "order": 28
+    },
+    {
+      "id": "cmxk3sdc70011uvwk3v6ytcio",
+      "name": "Vercel",
+      "icon": "https://cdn.simpleicons.org/vercel",
+      "category": "DevOps & Cloud",
+      "order": 29
+    },
+    {
+      "id": "cmxk3sdc70012uvwk5bxooz37",
+      "name": "Cloudinary",
+      "icon": "https://cdn.simpleicons.org/cloudinary",
+      "category": "DevOps & Cloud",
+      "order": 30
+    },
+    {
+      "id": "cmxk3sdc70013uvwkyvcehk7f",
+      "name": "Git & GitHub",
+      "icon": "https://cdn.simpleicons.org/github",
+      "category": "DevOps & Cloud",
+      "order": 31
+    },
+    {
+      "id": "cmxk3sdc70014uvwkbmwqz3hw",
+      "name": "Cursor",
+      "icon": "https://cdn.simpleicons.org/cursor",
+      "category": "AI & Tools",
+      "order": 32
+    },
+    {
+      "id": "cmxk3sdc80015uvwk0gg0oz32",
+      "name": "Claude Code",
+      "icon": "https://cdn.simpleicons.org/claude",
+      "category": "AI & Tools",
+      "order": 33
+    },
+    {
+      "id": "cmxk3sdc80016uvwkvka4rmtn",
+      "name": "Figma",
+      "icon": "https://cdn.simpleicons.org/figma",
+      "category": "AI & Tools",
+      "order": 34
+    }
   ]
 }

@@ -11,7 +11,7 @@ const PRINCIPLES = [
 
 export default function About({ profile }: { profile: Profile }) {
   return (
-    <section id="about" className="container py-24 md:py-32">
+    <section id="about" className="container py-20 md:py-28">
       <SectionHeading index="01" eyebrow="About" title="Engineering with" accent="intent." />
 
       <div className="grid gap-4 md:grid-cols-6">
@@ -42,7 +42,7 @@ export default function About({ profile }: { profile: Profile }) {
             <p className="eyebrow">What I do</p>
             <div className="mt-4 flex flex-wrap gap-2">
               {profile.focusAreas.map((f) => (
-                <span key={f} className="rounded-full border border-line bg-white/[0.03] px-4 py-2 text-sm text-fg/85">
+                <span key={f} className="rounded-md border border-line bg-ink/[0.03] px-4 py-2 text-sm text-fg/85">
                   {f}
                 </span>
               ))}

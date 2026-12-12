@@ -1,5 +1,6 @@
 import "server-only";
 import { timingSafeEqual, createHash } from "node:crypto";
+import { cache } from "react";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { auth } from "./auth";
@@ -69,8 +70,9 @@ export async function syncAdminUser() {
   }
 }
 
-/** Returns the session only if it belongs to the env-configured admin. */
-export async function getAdminSession() {
+/** Returns the session only if it belongs to the env-configured admin.
+ *  Wrapped in React cache(): layout + page share ONE lookup per request. */
+export const getAdminSession = cache(async () => {
   try {
     const session = await auth.api.getSession({ headers: await headers() });
     if (!session) return null;
@@ -80,7 +82,7 @@ export async function getAdminSession() {
   } catch {
     return null;
   }
-}
+});
 
 /** Use at the top of every admin page / server action. */
 export async function requireAdmin() {

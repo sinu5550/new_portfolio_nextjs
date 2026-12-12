@@ -10,7 +10,7 @@ export default function ProjectsSection({ projects }: { projects: Project[] }) {
   const rest = projects.filter((p) => !p.featured);
 
   return (
-    <section id="projects" className="container py-24 md:py-32">
+    <section id="projects" className="container py-20 md:py-28">
       <SectionHeading index="03" eyebrow="Selected work" title="Things I've" accent="built.">
         <p className="max-w-sm text-muted">
           {projects.length} projects — from production SaaS to experiments. Featured work first.
@@ -19,7 +19,7 @@ export default function ProjectsSection({ projects }: { projects: Project[] }) {
 
       <div className="grid gap-5 md:grid-cols-2">
         {featured.map((p, i) => {
-          const wide = i === 0;
+          const wide = i === 0 || (i === featured.length - 1 && (featured.length - 1) % 2 === 1);
           return (
             <Reveal
               as="article"
@@ -27,8 +27,8 @@ export default function ProjectsSection({ projects }: { projects: Project[] }) {
               delay={(i % 2) * 0.06}
               className={`card group overflow-hidden ${wide ? "md:col-span-2" : ""}`}
             >
-              <div className={wide ? "grid md:grid-cols-[1.4fr_1fr]" : ""}>
-                <div className={`relative overflow-hidden border-b border-line bg-elevated ${wide ? "aspect-[16/10] md:aspect-auto md:min-h-[420px] md:border-b-0 md:border-r" : "aspect-[16/10]"}`}>
+              <div className={wide ? "grid md:grid-cols-[1.5fr_1fr] md:items-center" : ""}>
+                <div className={`relative aspect-[16/10] overflow-hidden border-b border-line bg-elevated ${wide ? "md:border-b-0 md:border-r" : ""}`}>
                   <ProjectCover
                     src={p.image}
                     title={p.title}

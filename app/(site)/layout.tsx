@@ -1,3 +1,4 @@
+import ScrollToTop from "@/components/site/ScrollToTop";
 import SmoothScroll from "@/components/site/SmoothScroll";
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
@@ -5,6 +6,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
     <>
       <SmoothScroll />
       {children}
+      <ScrollToTop />
     </>
   );
 }

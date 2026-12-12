@@ -142,10 +142,10 @@ export default function CrudList({
               <p className="truncate font-medium">{row[titleKey]}</p>
               {subtitleKey && <p className="truncate text-sm text-muted">{row[subtitleKey]}</p>}
             </div>
-            <button onClick={() => open(row)} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-white/5 hover:text-white" aria-label="Edit">
+            <button onClick={() => open(row)} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-ink/5 hover:text-fg" aria-label="Edit">
               <Pencil size={14} />
             </button>
-            <button onClick={() => remove(row.id)} disabled={pending} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-red-500/10 hover:text-red-300" aria-label="Delete">
+            <button onClick={() => remove(row.id)} disabled={pending} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-red-500/10 hover:text-red-500" aria-label="Delete">
               <Trash2 size={14} />
             </button>
           </div>

@@ -21,7 +21,7 @@ export function Toggle({ checked, onChange, label }: { checked: boolean; onChang
       className="flex items-center gap-2.5 text-sm"
       aria-pressed={checked}
     >
-      <span className={`relative h-5 w-9 rounded-full transition ${checked ? "bg-accent" : "bg-white/10"}`}>
+      <span className={`relative h-5 w-9 rounded-full transition ${checked ? "bg-accent" : "bg-ink/10"}`}>
         <span className={`absolute top-0.5 h-4 w-4 rounded-full bg-white transition-all ${checked ? "left-[18px]" : "left-0.5"}`} />
       </span>
       {label}

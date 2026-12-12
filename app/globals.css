@@ -2,17 +2,56 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ─── Theme tokens (RGB channels) — light is the default ──────────────── */
 @layer base {
-  :root { color-scheme: dark; }
-  html { -webkit-text-size-adjust: 100%; }
-  body { @apply bg-bg text-fg antialiased; font-feature-settings: "ss01", "cv11"; }
-  ::selection { background: rgba(124, 147, 255, 0.35); color: #fff; }
-  :focus-visible { outline: 2px solid #7c93ff; outline-offset: 3px; border-radius: 6px; }
+  :root {
+    color-scheme: light;
+    /* Warm paper — easy on the eyes, never pure white */
+    --bg: 246 241 232;
+    --surface: 251 248 242;
+    --elevated: 239 232 220;
+    --fg: 31 27 22;
+    --muted: 112 102 90;
+    --ink: 52 36 18;
+    --line: rgba(70, 48, 22, 0.13);
+    --accent: 194 80 27;
+    --accent-soft: 224 122 63;
+    --accent-deep: 154 52 18;
+    --live: 21 128 61;
+    --grid: rgba(70, 48, 22, 0.06);
+    --glow-1: rgba(224, 122, 63, 0.16);
+    --glow-2: rgba(217, 168, 64, 0.12);
+    --gradient-from: #1f1b16;
+  }
+  .dark {
+    color-scheme: dark;
+    /* Warm charcoal */
+    --bg: 18 16 14;
+    --surface: 26 23 20;
+    --elevated: 34 30 26;
+    --fg: 239 232 222;
+    --muted: 163 152 136;
+    --ink: 255 240 220;
+    --line: rgba(255, 236, 210, 0.09);
+    --accent: 240 138 75;
+    --accent-soft: 246 168 115;
+    --accent-deep: 217 98 43;
+    --live: 74 222 128;
+    --grid: rgba(255, 236, 210, 0.04);
+    --glow-1: rgba(240, 138, 75, 0.14);
+    --glow-2: rgba(217, 168, 64, 0.07);
+    --gradient-from: #efe8de;
+  }
 
-  /* Slim custom scrollbar */
-  * { scrollbar-width: thin; scrollbar-color: #2a2f38 transparent; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-bg text-fg antialiased; transition: background-color 0.25s ease, color 0.25s ease; }
+  ::selection { background: rgb(var(--accent) / 0.3); }
+  :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 4px; }
+  h1, h2, h3, h4 { letter-spacing: -0.025em; }
+
+  * { scrollbar-width: thin; scrollbar-color: rgb(var(--ink) / 0.18) transparent; }
   ::-webkit-scrollbar { width: 8px; height: 8px; }
-  ::-webkit-scrollbar-thumb { background: #2a2f38; border-radius: 8px; }
+  ::-webkit-scrollbar-thumb { background: rgb(var(--ink) / 0.18); border-radius: 4px; }
 }
 
 /* Lenis */
@@ -22,49 +61,39 @@ html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-stopped { overflow: hidden; }
 
 @layer components {
-  .card {
-    @apply relative rounded-2xl border border-line bg-surface/80;
-  }
-  .card-hover {
-    @apply transition-colors duration-300 hover:border-white/15 hover:bg-elevated/80;
-  }
-  .eyebrow {
-    @apply font-mono text-[11px] uppercase tracking-[0.2em] text-muted;
-  }
-  .chip {
-    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white/[0.03] px-2.5 py-1 font-mono text-[11px] text-fg/80;
-  }
+  .card { @apply relative rounded-lg border border-line bg-surface; }
+  .card-hover { @apply transition-colors duration-300 hover:border-ink/20 hover:bg-elevated/60; }
+  .eyebrow { @apply font-mono text-[11px] uppercase tracking-[0.2em] text-muted; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded border border-line bg-ink/[0.03] px-2 py-0.5 font-mono text-[11px] text-fg/80; }
   .btn {
-    @apply inline-flex h-11 items-center justify-center gap-2 rounded-full px-5 text-sm font-medium transition-all duration-200 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50;
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-md px-5 text-sm font-medium transition-all duration-200 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50;
   }
-  .btn-primary { @apply btn bg-fg text-bg hover:bg-white; }
-  .btn-ghost { @apply btn border border-line bg-white/[0.03] text-fg hover:border-white/20 hover:bg-white/[0.06]; }
+  .btn-primary { @apply btn bg-fg text-bg hover:bg-fg/85; }
+  .btn-ghost { @apply btn border border-line bg-ink/[0.03] text-fg hover:border-ink/25 hover:bg-ink/[0.06]; }
   .text-gradient {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(110deg, #ffffff 10%, #a5b4ff 45%, #7c93ff 60%, #ffffff 90%);
+    background-image: linear-gradient(110deg, var(--gradient-from) 10%, rgb(var(--accent-soft)) 45%, rgb(var(--accent)) 60%, var(--gradient-from) 90%);
     background-size: 200% auto;
   }
   .input {
-    @apply w-full rounded-xl border border-line bg-black/30 px-3.5 py-2.5 text-sm text-fg placeholder:text-muted/60 outline-none transition focus:border-accent/60 focus:ring-2 focus:ring-accent/20;
+    @apply w-full rounded-md border border-line bg-ink/[0.03] px-3.5 py-2.5 text-sm text-fg placeholder:text-muted/60 outline-none transition focus:border-accent/60 focus:ring-2 focus:ring-accent/20;
   }
 }
 
 /* Static decorative backgrounds — gradients only, no filter blur (cheap to paint) */
 .bg-grid {
   background-image:
-    linear-gradient(to right, rgba(255,255,255,0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255,255,255,0.045) 1px, transparent 1px);
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
 }
 .bg-aurora {
   background:
-    radial-gradient(600px 300px at 20% 10%, rgba(124,147,255,0.18), transparent 70%),
-    radial-gradient(500px 280px at 85% 20%, rgba(167,139,250,0.12), transparent 70%),
-    radial-gradient(700px 300px at 50% 100%, rgba(79,99,224,0.08), transparent 70%);
+    radial-gradient(600px 300px at 20% 10%, var(--glow-1), transparent 70%),
+    radial-gradient(500px 280px at 85% 20%, var(--glow-2), transparent 70%);
 }
-.ring-glow { box-shadow: 0 0 0 1px rgba(255,255,255,0.06), 0 20px 80px -20px rgba(124,147,255,0.35); }
-
+.ring-glow { box-shadow: 0 0 0 1px var(--line), 0 24px 70px -24px rgb(var(--accent) / 0.35); }
 .mask-fade-x { mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent); }
 
 @media (prefers-reduced-motion: reduce) {

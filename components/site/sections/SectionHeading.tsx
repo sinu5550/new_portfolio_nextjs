@@ -19,7 +19,7 @@ export default function SectionHeading({
         <p className="eyebrow">
           <span className="text-accent">{index}</span> — {eyebrow}
         </p>
-        <h2 className="mt-4 text-4xl font-semibold tracking-[-0.035em] md:text-5xl">
+        <h2 className="mt-3 text-[2rem] font-semibold leading-tight tracking-[-0.03em] sm:text-4xl md:text-5xl">
           {title} {accent && <span className="font-serif font-normal italic text-fg/70">{accent}</span>}
         </h2>
       </div>

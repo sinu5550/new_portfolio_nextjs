@@ -23,7 +23,7 @@ export default function SocialIcons({ socials, className = "" }: { socials: Soci
             target="_blank"
             rel="noopener noreferrer"
             aria-label={label}
-            className="grid h-10 w-10 place-items-center rounded-full border border-line bg-white/[0.03] text-fg/80 transition hover:border-white/20 hover:text-white"
+            className="grid h-10 w-10 place-items-center rounded-md border border-line bg-ink/[0.03] text-fg/80 transition hover:border-ink/20 hover:text-fg"
           >
             <Icon size={15} />
           </a>
