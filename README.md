@@ -1,37 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Intisar Ahmed Siyan — Portfolio
 
-## Getting Started
+Next.js 16 portfolio with a built-in, protected admin panel at `/admin_panel`.
 
-First, run the development server:
+**Stack:** Next.js (App Router, ISR, Server Actions) · Prisma · Supabase Postgres · Better Auth · Tailwind · Lenis · Motion
+
+## Local setup
 
 ```bash
+npm install
+cp .env.example .env      # fill in values
+npm run db:deploy         # apply migrations
+npm run db:seed           # seed content (only fills empty tables)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Environment variables
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+| Name | Purpose |
+| --- | --- |
+| `DATABASE_URL` | Supabase transaction pooler (port 6543, `?pgbouncer=true&connection_limit=1`) |
+| `DIRECT_URL` | Supabase session pooler (port 5432) — used for migrations |
+| `BETTER_AUTH_SECRET` | 32+ random bytes (`openssl rand -base64 32`) |
+| `BETTER_AUTH_URL` | Optional. Leave unset on Vercel — the `*.vercel.app` URL is detected automatically. Set it only for a custom domain. |
+| `ADMIN_EMAIL` / `ADMIN_PASSWORD` | The only credentials that can sign in. Password ≥ 12 chars. Changing them in env rotates the login on next sign-in. |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Special characters in the DB password must be URL-encoded (`@` → `%40`).
 
-## Learn More
+## Deploy (Vercel)
 
-To learn more about Next.js, take a look at the following resources:
+1. Add the env vars above (skip `BETTER_AUTH_URL`) in **Vercel → Project → Settings → Environment Variables**.
+2. Deploy. The build runs `prisma generate && next build`.
+3. After changing `prisma/schema.prisma`, run `npm run db:migrate` locally (creates + applies a migration) and commit the migration.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Admin security
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# new_portfolio_nextjs
+- Single admin, credentials only from env; sign-up disabled; no public `/api/auth` routes.
+- Login is rate-limited (5 failed attempts / 15 min per IP, stored in Postgres) with constant-time comparison.
+- Session cookie: `HttpOnly`, `Secure`, `SameSite=Strict`, 12h lifetime, one active session.
+- Every admin page and server action re-checks the session; all input validated with zod.
+- Server Actions reject cross-origin requests (CSRF); strict security headers + CSP; admin is `noindex`.
+- Row Level Security is enabled on every table, so Supabase's public REST API (anon key) cannot read or write data.

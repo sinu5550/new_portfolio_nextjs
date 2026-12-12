@@ -2,89 +2,308 @@
   "profile": {
     "name": "Intisar Ahmed Siyan",
     "role": "Full-Stack Software Engineer",
-    "education": "B.Sc. in CSE from AIUB (CGPA: 3.64)",
-    "stats": [
-      "30,000+ lines of production code",
-      "130+ solved algorithmic challenges on HackerRank"
+    "headline": "I build fast, scalable products — from multi-tenant backends to interfaces people enjoy using.",
+    "bio": "I'm a full-stack engineer who cares about clean architecture, performance and the small details that make software feel effortless. I work across the stack — Next.js and React on the front, NestJS, Node and Django on the back — and I ship with modern, AI-assisted workflows to move from idea to production quickly without cutting corners.",
+    "bioSecondary": "From SaaS microservices to real-time booking systems, I enjoy turning complex problems into simple, reliable products.",
+    "education": "B.Sc. in CSE, AIUB — CGPA 3.64",
+    "location": "Dhaka, Bangladesh",
+    "email": "intisarahmedsiyan@gmail.com",
+    "resumeUrl": "https://drive.google.com/file/d/17hFQsAcJhq1HIJb-gOebFG49ob5ZYxQt/view?usp=sharing",
+    "available": true,
+    "focusAreas": [
+      "Full-Stack Web Apps",
+      "Microservices & APIs",
+      "SaaS & Multi-tenant Systems",
+      "UI Engineering",
+      "System Architecture"
     ],
-    "experience": [
-      {
-        "company": "Deepchain Labs",
-        "role": "Fullstack Developer Intern (Product Engineering Team)",
-        "focus": "SaaS multi-tenant microservices"
-      },
-      {
-        "company": "Goinnovior Ltd",
-        "role": "Fullstack Developer Intern",
-        "focus": "Built UI features and server-side logic"
-      }
-    ]
+    "socials": {
+      "github": "https://github.com/sinu5550",
+      "linkedin": "https://www.linkedin.com/in/siyan5550/",
+      "facebook": "https://www.facebook.com/intisarahmed.siyan.1"
+    }
   },
+  "stats": [
+    { "id": "s1", "value": "30K+", "label": "Lines of production code", "order": 0 },
+    { "id": "s2", "value": "130+", "label": "Algorithmic problems solved on HackerRank", "order": 1 },
+    { "id": "s3", "value": "50+", "label": "Repositories shipped on GitHub", "order": 2 },
+    { "id": "s4", "value": "3.64", "label": "CGPA, B.Sc. in CSE", "order": 3 }
+  ],
+  "experience": [
+    {
+      "id": "e1",
+      "company": "Deepchain Labs",
+      "role": "Full-Stack Developer Intern",
+      "period": "Product Engineering Team",
+      "focus": "SaaS · Multi-tenant microservices",
+      "description": "Worked in the product engineering team building features for multi-tenant SaaS microservices across the frontend and backend.",
+      "order": 0
+    },
+    {
+      "id": "e2",
+      "company": "Goinnovior Ltd",
+      "role": "Full-Stack Developer Intern",
+      "period": "",
+      "focus": "UI features · Server-side logic",
+      "description": "Built UI features and server-side logic for client products, including an executive portfolio for the company's CEO.",
+      "order": 1
+    }
+  ],
   "projects": [
     {
-      "id": "1",
-      "title": "Kahafil Ora Portfolio",
-      "category": "Executive Portfolio",
-      "image": "https://i.postimg.cc/FKf27v47/kahafil.png",
-      "tech": ["Next.js", "Tailwind CSS"],
-      "description": "Executive portfolio developed for the CEO of Goinnovior Ltd, featuring high-end UI/UX and responsive layouts.",
-      "links": {
-        "live": "https://kahafil-ora-portfolio.vercel.app",
-        "repo": "https://github.com/sinu5550/kahafil-ora-portfolio"
-      }
-    },
-    {
-      "id": "2",
+      "id": "p1",
       "title": "Foodio",
-      "category": "Comprehensive Food Ordering Platform",
+      "category": "Food Ordering Platform",
+      "description": "A decoupled food-ordering platform with a customer storefront, a secure admin dashboard and a centralized NestJS backend.",
       "image": "https://i.postimg.cc/Jhy9G8LV/screencapture-foodio-user-siyan-vercel-app-2026-04-28-19-39-59.png",
       "tech": ["Next.js", "TypeScript", "NestJS", "Tailwind CSS"],
-      "description": "Architected a decoupled application with a user storefront, secure admin dashboard, and centralized backend.",
-      "links": {
-        "live": "https://foodio-user.vercel.app",
-        "userRepo": "https://github.com/sinu5550/foodio-user",
-        "adminRepo": "https://github.com/sinu5550/foodio-admin",
-        "serverRepo": "https://github.com/sinu5550/foodio-server"
-      }
+      "links": [
+        { "label": "Live", "url": "https://foodio-user.vercel.app", "kind": "live" },
+        { "label": "User App", "url": "https://github.com/sinu5550/foodio-user", "kind": "repo" },
+        { "label": "Admin", "url": "https://github.com/sinu5550/foodio-admin", "kind": "repo" },
+        { "label": "Server", "url": "https://github.com/sinu5550/foodio-server", "kind": "repo" }
+      ],
+      "featured": true, "published": true, "year": "2026", "order": 0
     },
     {
-      "id": "3",
+      "id": "p2",
+      "title": "Smart HRMS",
+      "category": "HR Management SaaS",
+      "description": "A human-resource management system split into an employee-facing frontend, an admin console and a dedicated API server.",
+      "image": "",
+      "tech": ["TypeScript", "REST API", "Admin Dashboard"],
+      "links": [
+        { "label": "Frontend", "url": "https://github.com/sinu5550/smart-hrms-frontend", "kind": "repo" },
+        { "label": "Admin", "url": "https://github.com/sinu5550/smart-hrms-admin", "kind": "repo" },
+        { "label": "Server", "url": "https://github.com/sinu5550/smart-hrms-server", "kind": "repo" }
+      ],
+      "featured": true, "published": true, "year": "2026", "order": 1
+    },
+    {
+      "id": "p3",
       "title": "ParkSpotter",
       "category": "Parking Management System",
+      "description": "Multi-dashboard parking system with real-time slot booking and map clustering, delivering 50% faster data retrieval. Ships as a PWA.",
       "image": "https://i.postimg.cc/P5VgXx0B/park.png",
       "tech": ["React", "JavaScript", "Django REST API", "PWA"],
-      "description": "Multi-dashboard system managing real-time slot bookings and map clustering with 50% faster data retrieval.",
-      "links": {
-        "live": "https://parkspotter.netlify.app/",
-        "userApp": "https://development-parkspotter-pwa.netlify.app/",
-        "adminRepo": "https://github.com/sinu5550/Parkspotter-admin",
-        "frontendRepo": "https://github.com/sinu5550/ParkSpotter-Frontends"
-      }
+      "links": [
+        { "label": "Live", "url": "https://parkspotter.netlify.app/", "kind": "live" },
+        { "label": "User App", "url": "https://development-parkspotter-pwa.netlify.app/", "kind": "live" },
+        { "label": "Admin", "url": "https://github.com/sinu5550/Parkspotter-admin", "kind": "repo" }
+      ],
+      "featured": true, "published": true, "year": "2024", "order": 2
     },
     {
-      "id": "4",
+      "id": "p4",
+      "title": "Kahafil Ora Portfolio",
+      "category": "Executive Portfolio",
+      "description": "Executive portfolio built for the CEO of Goinnovior Ltd, with a premium UI, refined motion and fully responsive layouts.",
+      "image": "https://i.postimg.cc/FKf27v47/kahafil.png",
+      "tech": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "links": [
+        { "label": "Live", "url": "https://kahafil-ora-portfolio.vercel.app", "kind": "live" },
+        { "label": "Code", "url": "https://github.com/sinu5550/kahafil-ora-portfolio", "kind": "repo" }
+      ],
+      "featured": true, "published": true, "year": "2026", "order": 3
+    },
+    {
+      "id": "p5",
       "title": "DevTech Ltd.",
       "category": "IT Solutions Platform",
+      "description": "High-performance corporate site using Next.js server components and choreographed GSAP animations.",
       "image": "https://i.postimg.cc/Dwp9vZR9/devtech.png",
       "tech": ["Next.js", "Tailwind CSS", "Shadcn UI", "GSAP"],
-      "description": "High-performance corporate platform using Next.js server components and complex GSAP animations.",
-      "links": {
-        "live": "https://devtech-agency-nextjs.vercel.app/",
-        "repo": "https://github.com/sinu5550/devtech_agency_nextjs_client"
-      }
+      "links": [
+        { "label": "Live", "url": "https://devtech-agency-nextjs.vercel.app/", "kind": "live" },
+        { "label": "Code", "url": "https://github.com/sinu5550/devtech_agency_nextjs_client", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2025", "order": 4
     },
     {
-      "id": "5",
+      "id": "p6",
+      "title": "Ekhone E-commerce",
+      "category": "E-commerce Platform",
+      "description": "Full e-commerce suite with a shopping storefront, an admin panel for catalogue and orders, and a Node.js API server.",
+      "image": "",
+      "tech": ["JavaScript", "Node.js", "Admin Dashboard"],
+      "links": [
+        { "label": "Storefront", "url": "https://github.com/sinu5550/ekhone-ecommerce-frontend", "kind": "repo" },
+        { "label": "Admin", "url": "https://github.com/sinu5550/ekhone-ecommerce-admin", "kind": "repo" },
+        { "label": "Server", "url": "https://github.com/sinu5550/ekhone-ecommerce-server", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2026", "order": 5
+    },
+    {
+      "id": "p7",
+      "title": "Multivendor Marketplace",
+      "category": "Multi-vendor E-commerce",
+      "description": "A multi-vendor marketplace with a dedicated seller dashboard for managing products, inventory and orders.",
+      "image": "",
+      "tech": ["TypeScript", "Next.js", "Dashboard"],
+      "links": [
+        { "label": "Marketplace", "url": "https://github.com/sinu5550/multivendor-e-commerce", "kind": "repo" },
+        { "label": "Seller Dashboard", "url": "https://github.com/sinu5550/multivendor-seller-dashboard", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2026", "order": 6
+    },
+    {
+      "id": "p8",
+      "title": "Hospital Management System",
+      "category": "Healthcare Software",
+      "description": "Hospital management application covering patients, doctors and appointments in a typed, maintainable codebase.",
+      "image": "",
+      "tech": ["TypeScript"],
+      "links": [
+        { "label": "Code", "url": "https://github.com/sinu5550/Hospital-Management-System", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2026", "order": 7
+    },
+    {
+      "id": "p9",
+      "title": "StepNext Job Portal",
+      "category": "Job Portal",
+      "description": "Job portal connecting candidates and employers, with job listings, applications and a separate API server.",
+      "image": "",
+      "tech": ["JavaScript", "Node.js"],
+      "links": [
+        { "label": "Client", "url": "https://github.com/sinu5550/stepnext-job-portal", "kind": "repo" },
+        { "label": "Server", "url": "https://github.com/sinu5550/stepnext-jobportal-server", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2026", "order": 8
+    },
+    {
+      "id": "p10",
+      "title": "Dazzling Diva",
+      "category": "Fashion E-commerce",
+      "description": "Storefront for a fashion brand with product browsing, cart and a polished shopping experience.",
+      "image": "",
+      "tech": ["JavaScript"],
+      "links": [
+        { "label": "Code", "url": "https://github.com/sinu5550/dazzling-diva-ecommerce-frontend", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2026", "order": 9
+    },
+    {
+      "id": "p11",
+      "title": "HRMS",
+      "category": "HR Management",
+      "description": "Earlier iteration of an HR management system with a TypeScript client and a Node.js server.",
+      "image": "",
+      "tech": ["TypeScript", "Node.js"],
+      "links": [
+        { "label": "Client", "url": "https://github.com/sinu5550/hrms-client", "kind": "repo" },
+        { "label": "Server", "url": "https://github.com/sinu5550/hrms-server", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2026", "order": 10
+    },
+    {
+      "id": "p12",
       "title": "JustGive",
       "category": "Donation & Reward Platform",
+      "description": "Secure API backend for item donations and virtual-currency transactions with a relational database schema.",
       "image": "https://i.postimg.cc/Z5sGbR1t/justgive.png",
       "tech": ["Django REST API", "JavaScript", "PostgreSQL"],
-      "description": "Secure API backend for item donations and virtual currency transactions with complex database schemas.",
-      "links": {
-        "live": "https://justgive.netlify.app/",
-        "clientSide": "https://github.com/sinu5550/just-give-client",
-        "serverSide": "https://github.com/sinu5550/just-give-server-api"
-      }
+      "links": [
+        { "label": "Live", "url": "https://justgive.netlify.app/", "kind": "live" },
+        { "label": "Client", "url": "https://github.com/sinu5550/just-give-client", "kind": "repo" },
+        { "label": "API", "url": "https://github.com/sinu5550/just-give-server-api", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2024", "order": 11
+    },
+    {
+      "id": "p13",
+      "title": "Lifestyle Achievement Passport",
+      "category": "Web Application",
+      "description": "A decentralized lifestyle achievement passport for recording and verifying personal milestones.",
+      "image": "",
+      "tech": ["PHP"],
+      "links": [
+        { "label": "Code", "url": "https://github.com/sinu5550/decentralized_lifestyle_achievement_passport", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2026", "order": 12
+    },
+    {
+      "id": "p14",
+      "title": "Quizistic",
+      "category": "Quiz Platform",
+      "description": "Quiz platform built with Django where users take quizzes by category and track their scores.",
+      "image": "",
+      "tech": ["Python", "Django"],
+      "links": [
+        { "label": "Code", "url": "https://github.com/sinu5550/Quizistic", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2024", "order": 13
+    },
+    {
+      "id": "p15",
+      "title": "Library Management System",
+      "category": "Management System",
+      "description": "Library management app for books, borrowing and returns with user accounts.",
+      "image": "",
+      "tech": ["Python", "Django"],
+      "links": [
+        { "label": "Code", "url": "https://github.com/sinu5550/Library_Management_System", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2024", "order": 14
+    },
+    {
+      "id": "p16",
+      "title": "Car Mart",
+      "category": "Marketplace",
+      "description": "Car marketplace where users browse brands, view cars and place orders.",
+      "image": "",
+      "tech": ["Python", "Django"],
+      "links": [
+        { "label": "Code", "url": "https://github.com/sinu5550/car-mart", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2024", "order": 15
+    },
+    {
+      "id": "p17",
+      "title": "Employee Management System",
+      "category": "Management System",
+      "description": "Employee management system for records and administration, built for the Web Technologies course.",
+      "image": "",
+      "tech": ["PHP"],
+      "links": [
+        { "label": "Code", "url": "https://github.com/sinu5550/employee-management-system-Webtech", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2025", "order": 16
+    },
+    {
+      "id": "p18",
+      "title": "Bikers Hub",
+      "category": "Inventory Management",
+      "description": "Bike inventory web app with a JavaScript client and a Node.js server.",
+      "image": "",
+      "tech": ["JavaScript", "Node.js"],
+      "links": [
+        { "label": "Client", "url": "https://github.com/sinu5550/bikers-hub", "kind": "repo" },
+        { "label": "Server", "url": "https://github.com/sinu5550/bikers-hub-server", "kind": "repo" }
+      ],
+      "featured": false, "published": true, "year": "2023", "order": 17
     }
+  ],
+  "skills": [
+    { "id": "k1", "name": "TypeScript", "icon": "/images/skills/typescript.png", "category": "Languages", "order": 0 },
+    { "id": "k2", "name": "JavaScript", "icon": "/images/skills/javascript.png", "category": "Languages", "order": 1 },
+    { "id": "k3", "name": "Python", "icon": "/images/skills/python.png", "category": "Languages", "order": 2 },
+    { "id": "k4", "name": "Java", "icon": "/images/skills/java.png", "category": "Languages", "order": 3 },
+    { "id": "k5", "name": "C++", "icon": "/images/skills/c++.png", "category": "Languages", "order": 4 },
+    { "id": "k6", "name": "C", "icon": "/images/skills/c.png", "category": "Languages", "order": 5 },
+    { "id": "k7", "name": "Next.js", "icon": "/images/skills/next.png", "category": "Frontend", "order": 6 },
+    { "id": "k8", "name": "React", "icon": "/images/skills/react.png", "category": "Frontend", "order": 7 },
+    { "id": "k9", "name": "Tailwind CSS", "icon": "", "category": "Frontend", "order": 8 },
+    { "id": "k10", "name": "NestJS", "icon": "", "category": "Backend", "order": 9 },
+    { "id": "k11", "name": "Node.js", "icon": "/images/skills/node.png", "category": "Backend", "order": 10 },
+    { "id": "k12", "name": "Express", "icon": "/images/skills/express.png", "category": "Backend", "order": 11 },
+    { "id": "k13", "name": "Django", "icon": "/images/skills/django.png", "category": "Backend", "order": 12 },
+    { "id": "k14", "name": "PostgreSQL", "icon": "", "category": "Data", "order": 13 },
+    { "id": "k15", "name": "MongoDB", "icon": "/images/skills/mongodb.png", "category": "Data", "order": 14 },
+    { "id": "k16", "name": "Prisma", "icon": "", "category": "Data", "order": 15 },
+    { "id": "k17", "name": "Firebase", "icon": "/images/skills/firebase.png", "category": "Data", "order": 16 },
+    { "id": "k18", "name": "Git", "icon": "/images/skills/git.png", "category": "Tools", "order": 17 },
+    { "id": "k19", "name": "VS Code", "icon": "/images/skills/vscode.png", "category": "Tools", "order": 18 },
+    { "id": "k20", "name": "AI-assisted Dev", "icon": "", "category": "Tools", "order": 19 }
   ]
 }
